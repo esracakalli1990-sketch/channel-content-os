@@ -20,5 +20,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-11-29T06:31:17+00:00",
+    "publish_at": "2026-11-29T23:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIICWsLxk4-EELRUQWN433-1hUwXrNkAALCJQACTk9YUEJtuEQCMxBlPQQ",
+    "file_unique_id": "AgADwiUAAk5PWFA",
+    "file_size": 2824331,
+    "caption": "2",
+    "concept": {
+      "shape": "corrugated oval pod",
+      "material": "oxidized bronze and brushed brass plates",
+      "internal_detail": "nested bronze gear trains and tensioned steel linkage arms",
+      "button": "a round brass push-pin at the narrower tip",
+      "button_short": "the round brass push-pin",
+      "creature": "nile crocodile",
+      "shell_mechanic": "The corrugated oval casing separates down its dorsal ridge and the upper plates hinge outward like heavy trapdoors",
+      "emerging_parts": "Four jointed bronze legs and a segmented articulated tail",
+      "signature_move": "its hinged bronze jaws pivot open wide on their pin and snap shut with a heavy mechanical clack",
+      "turkish": "nile crocodile: Nil timsahi (Nehir kenarlarinda yasayan, pulu zirhli surungen) — oluklu oval koza, oksitlenmis bronz ve fircalanmis pirinc levhalar"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
