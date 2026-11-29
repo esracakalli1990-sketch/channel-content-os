@@ -273,7 +273,9 @@
     "tripodfish",
     "gharial",
     "great spotted woodpecker",
-    "nile crocodile"
+    "nile crocodile",
+    "smooth dogfish",
+    "common sole"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -478,6 +480,8 @@
     "keeled rhombic bar",
     "canted trapezoidal slab",
     "fluted teardrop pod",
-    "corrugated oval pod"
+    "corrugated oval pod",
+    "slender bowed arc",
+    "flat oblong slab"
   ]
 }
