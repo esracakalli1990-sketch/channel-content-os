@@ -1,27 +1,5 @@
 [
   {
-    "queued_at": "2026-11-30T07:39:56+00:00",
-    "publish_at": "2026-11-30T17:00:00+00:00",
-    "file_id": "BAACAgQAAxkBAAIIIWsNJ-dX7UKU1jWyuhqXiRtnTqfJAAJAIgAC-SloUDVvQSIZLWiVPQQ",
-    "file_unique_id": "AgADQCIAAvkpaFA",
-    "file_size": 2527994,
-    "caption": "1",
-    "concept": {
-      "shape": "slender bowed arc",
-      "material": "dark patinated copper and aged iron",
-      "internal_detail": "tiny brass escapement wheels and interlocking levers",
-      "button": "a small raised iron stud on the underside",
-      "button_short": "the small raised iron stud",
-      "creature": "smooth dogfish",
-      "shell_mechanic": "The curved copper body splits down its length and the two side plates hinge outward",
-      "emerging_parts": "A segmented tail spine and two lateral pectoral fins",
-      "signature_move": "its lateral pectoral fins pivot upward on their brass pins and its tail section wags once from side to side with a sharp click",
-      "turkish": "smooth dogfish: Dusuk burunlu kopekbaligi (Kucuk, ince govdemi ve kisa yuzgecli bir deniz canlisi) — ince yay bicimli ark, koyu patinali bakir ve eski demir"
-    },
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
-  },
-  {
     "queued_at": "2026-11-30T07:41:59+00:00",
     "publish_at": "2026-11-30T23:00:00+00:00",
     "file_id": "BAACAgQAAxkBAAIII2sNKGb6WmeK6c7P35WDF98XugG7AAJDIgAC-SloUFy0Htc3iZCgPQQ",
