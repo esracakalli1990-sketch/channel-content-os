@@ -6,7 +6,6 @@
     "moth",
     "scorpion",
     "grasshopper",
-    "nautilus",
     "seahorse",
     "giant isopod",
     "acorn weevil",
@@ -24,7 +23,6 @@
     "golden tortoise beetle",
     "dragonfly",
     "diving beetle",
-    "manta ray",
     "thorny skate",
     "rhinoceros beetle",
     "jewel beetle",
@@ -275,7 +273,9 @@
     "great spotted woodpecker",
     "nile crocodile",
     "smooth dogfish",
-    "common sole"
+    "common sole",
+    "nautilus",
+    "manta ray"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -468,20 +468,20 @@
     "slender asymmetrical crescent",
     "ribbed walnut ellipsoid",
     "tapered oval casing",
-    "cupped elliptical bivalve",
     "creased folding fan",
     "beveled ovate monocoque",
     "tapered asymmetric bulb",
     "flattened ovoid pod",
     "ribbed boat hull",
     "cupped elliptical pod",
-    "creased folding scroll",
     "smooth convex lozenge",
     "keeled rhombic bar",
     "canted trapezoidal slab",
     "fluted teardrop pod",
     "corrugated oval pod",
     "slender bowed arc",
-    "flat oblong slab"
+    "flat oblong slab",
+    "cupped elliptical bivalve",
+    "creased folding scroll"
   ]
 }
