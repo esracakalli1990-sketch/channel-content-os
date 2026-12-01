@@ -20,5 +20,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-01T07:19:33+00:00",
+    "publish_at": "2026-12-01T23:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIIPWsOdK9EqXkotNVvcxWXomWhm8yyAAJZIwAC-SlwUP9f_yjbMuApPQQ",
+    "file_unique_id": "AgADWSMAAvkpcFA",
+    "file_size": 2920369,
+    "caption": "2",
+    "concept": {
+      "shape": "creased folding scroll",
+      "material": "patinated brass and blackened steel",
+      "internal_detail": "fine copper coil springs, micro-piston linkages, and miniature brass levers",
+      "button": "a tiny sunken steel latch at the lower corner",
+      "button_short": "the tiny sunken steel latch at the lower corner",
+      "creature": "manta ray",
+      "shell_mechanic": "The rigid brass scroll unrolls its lateral corrugated wings outward along side tracks to expose the tiny brass drive shaft",
+      "emerging_parts": "Two jointed cephalic lobes and a narrow tail spine",
+      "signature_move": "its tiny brass tail spine slides upward along its central groove and returns with a metallic click",
+      "turkish": "manta ray: Seytan vatozu (Genis kanatli, kuyruklu deniz canlisi) — katlanmis kivrik rulo, patina kapli pirinc ve karartilmis celik"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
