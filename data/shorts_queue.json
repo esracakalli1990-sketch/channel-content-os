@@ -64,5 +64,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-01T09:39:22+00:00",
+    "publish_at": "2026-12-02T23:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIISGsOlVu6BeOEdJbI5bj99oHb-XAYAAKZHgAC-Sl4UPO9Yj1W3A-xPQQ",
+    "file_unique_id": "AgADmR4AAvkpeFA",
+    "file_size": 3310892,
+    "caption": "2",
+    "concept": {
+      "shape": "creased folding scroll",
+      "material": "blackened steel and brushed yellow brass",
+      "internal_detail": "fine brass clockwork springs and meshing micro-gears",
+      "button": "a smooth brass stud flush with the edge",
+      "button_short": "the smooth brass stud flush with the edge",
+      "creature": "masked lapwing",
+      "shell_mechanic": "The steel scroll panels unroll sideways and the outer casing splits into symmetrical wings",
+      "emerging_parts": "Two folded jointed legs, a hinged tail assembly, and a slender neck with a crested head plate",
+      "signature_move": "its amber glass eyes light up with a soft amber glow and its hinged beak plates snap open and shut once with a crisp click",
+      "turkish": "masked lapwing: Maskeli cay citcusu (uzun bacakli, ibikli kus) — katlanmis kivrik parpar, karartilmis celik ve fircalanmis sari pirinc"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
