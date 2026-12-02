@@ -276,7 +276,9 @@
     "nautilus",
     "manta ray",
     "broad club-tailed dinosaur",
-    "masked lapwing"
+    "masked lapwing",
+    "tokay gecko",
+    "flatfish"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -340,7 +342,6 @@
     "ribbed cone",
     "tessellated icosahedron",
     "facetted triangular block",
-    "ribbed hemispherical dome",
     "fluted octagonal drum",
     "fluted cylindrical thimble",
     "vaulted elliptical slab",
@@ -458,7 +459,6 @@
     "smooth asymmetrical crescent",
     "crested rhomboid nodule",
     "corrugated curved pod",
-    "flattened ovoid disc",
     "smooth teardrop capsule",
     "faceted pentagonal pod",
     "faceted oval pebble",
@@ -483,6 +483,8 @@
     "slender bowed arc",
     "flat oblong slab",
     "cupped elliptical bivalve",
-    "creased folding scroll"
+    "creased folding scroll",
+    "ribbed hemispherical dome",
+    "flattened ovoid disc"
   ]
 }
