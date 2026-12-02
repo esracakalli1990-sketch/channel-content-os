@@ -1,7 +1,7 @@
 [
   {
     "queued_at": "2026-12-01T09:37:18+00:00",
-    "publish_at": "2026-12-02T17:00:00+00:00",
+    "publish_at": "2026-12-02T17:20:31+00:00",
     "file_id": "BAACAgQAAxkBAAIIRmsOlTjf3beNyaxe0Uv0QjlC_kw4AAKYHgAC-Sl4UBQRM4t_8mJTPQQ",
     "file_unique_id": "AgADmB4AAvkpeFA",
     "file_size": 2723687,
@@ -19,7 +19,9 @@
       "turkish": "broad club-tailed dinosaur: Genis topuz kuyruklu dinozor (tarih oncesi, zirhli surungen) — cukur eliptik ikikapakli kabuk, oksitlenmis bakir ve dovme demir"
     },
     "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
+    "idea_version": "8509dc8ab17e",
+    "attempts": 1,
+    "first_publish_at": "2026-12-02T17:00:00+00:00"
   },
   {
     "queued_at": "2026-12-01T09:39:22+00:00",
