@@ -42,5 +42,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-02T08:29:24+00:00",
+    "publish_at": "2026-12-03T17:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIIU2sP1roCb_pLGcGCwB8OcpIIVmr7AALfIQACTUyAUM8-hsYe7G8BPQQ",
+    "file_unique_id": "AgAD3yEAAk1MgFA",
+    "file_size": 3326849,
+    "caption": "1",
+    "concept": {
+      "shape": "ribbed hemispherical dome",
+      "material": "dark wood and oxidized copper",
+      "internal_detail": "miniature brass cams and sliding copper plates",
+      "button": "a rounded copper button in the middle of the dome",
+      "button_short": "the rounded copper button on the dome",
+      "creature": "tokay gecko",
+      "shell_mechanic": "The ribbed wooden dome unclasps along six radial seams and drops its curved panels outward like flower petals",
+      "emerging_parts": "Four spread jointed legs, a flat articulating torso, and a long segmented tail",
+      "signature_move": "its copper-banded head pivots toward the side on its neck pin, and its front right leg lifts and sets down in a single clockwork step",
+      "turkish": "tokay gecko: Tokay gekosu (Gneydogu Asya'da yasayan, buyuk ve renkli bir kertenkele) — koyu ahsap ve oksitlenmis bakir"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
