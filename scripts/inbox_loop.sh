@@ -85,6 +85,18 @@ refresh() {
 IDEAS_FROM_UTC="${IDEAS_FROM_UTC:-2030}"
 ideas_requested=""
 
+# Set by the workflow when it could not queue the next round (GitHub 500s on
+# 1 December broke the chain for ~20 hours). Retried every poll until it works.
+successor_pending="${SUCCESSOR_PENDING:-0}"
+
+request_successor() {
+    [ "$successor_pending" = "1" ] || return 0
+    if gh workflow run shorts-inbox.yml --ref "$BRANCH" > /dev/null 2>&1; then
+        echo "Sıradaki tur istendi."
+        successor_pending=0
+    fi
+}
+
 request_ideas() {
     local now today
     now=$(date -u +%H%M)
@@ -137,6 +149,7 @@ while (( SECONDS < deadline )); do
 
     save_state || echo "Durum kaydedilemedi; sonraki turda tekrar denenecek."
     request_ideas
+    request_successor
     sleep "$POLL_SECONDS"
 done
 

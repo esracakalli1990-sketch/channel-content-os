@@ -57,9 +57,20 @@ jobs:
         # kalıyor (yenisi gelirse eskisi iptal olur), zincir kopmaz.
         # GITHUB_TOKEN'ın tetiklediği olaylar normalde yeni iş başlatmaz;
         # workflow_dispatch bunun belgelenmiş istisnası.
+        # 1 Aralık: GitHub bu isteğe HTTP 500 döndü, cron da 9 saat çalışmadı;
+        # yaklaşık 20 saat tur olmadı, gece fikirleri gelmedi. Artık birkaç
+        # kez deneniyor; yine olmazsa döngü tur boyunca denemeye devam ediyor.
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run shorts-inbox.yml --ref "$GITHUB_REF_NAME" || echo "Sıradaki tur istenemedi; cron devralacak."
+        run: |
+          for wait in 0 15 45 90; do
+            sleep "$wait"
+            if gh workflow run shorts-inbox.yml --ref "$GITHUB_REF_NAME"; then
+              exit 0
+            fi
+          done
+          echo "Sıradaki tur istenemedi; döngü tur boyunca yeniden deneyecek."
+          echo "SUCCESSOR_PENDING=1" >> "$GITHUB_ENV"
 
       - name: Kanca yazısı için bağımlılıklar
         # Runner'da sistem ffmpeg'i yok; tasinabilir olani pip ile geliyor.
