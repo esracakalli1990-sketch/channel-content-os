@@ -278,7 +278,9 @@
     "broad club-tailed dinosaur",
     "masked lapwing",
     "tokay gecko",
-    "flatfish"
+    "flatfish",
+    "little bustard",
+    "pine marten"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -485,6 +487,8 @@
     "cupped elliptical bivalve",
     "creased folding scroll",
     "ribbed hemispherical dome",
-    "flattened ovoid disc"
+    "flattened ovoid disc",
+    "hollow teardrop cylinder",
+    "smooth heavy walnut pod"
   ]
 }
