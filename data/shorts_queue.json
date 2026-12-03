@@ -42,5 +42,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-03T09:27:31+00:00",
+    "publish_at": "2026-12-04T17:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIIc2sRNcdksHQOOJgvF8-HBbsMI5riAALTIQACMoqIUL3J-RuyLxHHPQQ",
+    "file_unique_id": "AgAD0yEAAjKKiFA",
+    "file_size": 2925604,
+    "caption": "1",
+    "concept": {
+      "shape": "hollow teardrop cylinder",
+      "material": "dark antiqued silver and brushed copper",
+      "internal_detail": "intricate brass escapement wheels and tiny steel levers",
+      "button": "a small raised copper stud on the narrow tip",
+      "button_short": "the small raised copper stud",
+      "creature": "little bustard",
+      "shell_mechanic": "The teardrop cylinder slides apart horizontally along its copper seam and the two halves pivot outward to each side",
+      "emerging_parts": "A long articulated neck with a tiny rounded head and two folded jointed legs",
+      "signature_move": "its tiny silver beak plate dips downward once on its neck hinge and snaps back with a crisp click",
+      "turkish": "little bustard: Cüce toy kuşu (Avrupa ve Asya'da yasayan, küçük bir bozkır kuşu) — içi boş damla silindir, koyu antika gümüş ve fırçalanmış bakır"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
