@@ -64,5 +64,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-03T09:29:33+00:00",
+    "publish_at": "2026-12-04T23:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIIdWsRNk9i5rpY_hw85xzfIRVDZiHzAALVIQACMoqIUKQy_BWjgjfgPQQ",
+    "file_unique_id": "AgAD1SEAAjKKiFA",
+    "file_size": 2885263,
+    "caption": "2",
+    "concept": {
+      "shape": "smooth heavy walnut pod",
+      "material": "oiled dark walnut and blackened brass",
+      "internal_detail": "fine spring steel wires and miniature brass gears",
+      "button": "a flush brass disk set into the rounded base",
+      "button_short": "the flush brass disk",
+      "creature": "pine marten",
+      "shell_mechanic": "The heavy walnut pod splits cleanly down the middle and the shell halves roll outward flat against the palm",
+      "emerging_parts": "Four jointed limb struts and a slender segmented spine",
+      "signature_move": "its jointed bronze head pivots sharply to the left on its neck pin and clicks into place",
+      "turkish": "pine marten: Ağaç sansarı (Ormanlarda yaşayan, çevik, etçil bir memeli) — pürüzsüz ağır ceviz koza, yağlanmış koyu ceviz ağacı ve karartılmış pirinç"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
