@@ -1,27 +1,5 @@
 [
   {
-    "queued_at": "2026-12-02T08:31:26+00:00",
-    "publish_at": "2026-12-03T23:00:00+00:00",
-    "file_id": "BAACAgQAAxkBAAIIVWsP1vVMFx3Iyy12-P9gvlizG2i7AALhIQACTUyAUFD_86YcbS5GPQQ",
-    "file_unique_id": "AgAD4SEAAk1MgFA",
-    "file_size": 2801688,
-    "caption": "2",
-    "concept": {
-      "shape": "flattened ovoid disc",
-      "material": "blackened steel and polished yellow brass",
-      "internal_detail": "coiled hairsprings and interlocking gear sectors",
-      "button": "a flush copper button on the rim",
-      "button_short": "the flush copper button on the rim",
-      "creature": "flatfish",
-      "shell_mechanic": "The disc plates slide apart horizontally and the upper casing tilts upward on an internal scissor linkage",
-      "emerging_parts": "Two asymmetric optical brass lenses and a fringe of fin rays",
-      "signature_move": "its dual brass lens eyes pivot upward together on their stalks and snap back down with a sharp click",
-      "turkish": "flatfish: Pisi balığı (Yassı vücutlu, gözleri tek tarafta olan dip balığı) — yassı yumurta disk, karartılmış çelik ve cilalı sarı pirinç"
-    },
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
-  },
-  {
     "queued_at": "2026-12-03T09:27:31+00:00",
     "publish_at": "2026-12-04T17:00:00+00:00",
     "file_id": "BAACAgQAAxkBAAIIc2sRNcdksHQOOJgvF8-HBbsMI5riAALTIQACMoqIUL3J-RuyLxHHPQQ",
