@@ -280,7 +280,9 @@
     "tokay gecko",
     "flatfish",
     "little bustard",
-    "pine marten"
+    "pine marten",
+    "sandpiper",
+    "nuthatch"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -489,6 +491,8 @@
     "ribbed hemispherical dome",
     "flattened ovoid disc",
     "hollow teardrop cylinder",
-    "smooth heavy walnut pod"
+    "smooth heavy walnut pod",
+    "facetted biconical nugget",
+    "cupped elliptical bivalve pod"
   ]
 }
