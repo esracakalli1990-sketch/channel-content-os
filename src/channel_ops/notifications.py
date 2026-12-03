@@ -12,6 +12,7 @@ from __future__ import annotations
 import json
 import logging
 import os
+import time
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
@@ -20,6 +21,27 @@ from urllib.request import Request, urlopen
 logger = logging.getLogger(__name__)
 
 TELEGRAM_API = "https://api.telegram.org/bot{token}"
+
+
+# The runner's link to Telegram drops for a moment several times a day
+# ("Connection reset by peer"); on 2 December 19 of the inbox's polls failed
+# that way and each recovered on the next poll. A short retry absorbs it.
+# Only connection errors are retried: an HTTP error is Telegram's answer.
+RETRY_WAITS = (3, 10)
+
+
+def open_with_retry(request, *, timeout: float):
+    """urlopen that retries a dropped connection twice before giving up."""
+    for wait in (*RETRY_WAITS, None):
+        try:
+            return urlopen(request, timeout=timeout)
+        except HTTPError:
+            raise
+        except (URLError, ConnectionError, TimeoutError) as exc:
+            if wait is None:
+                raise exc if isinstance(exc, URLError) else URLError(exc) from exc
+            logger.warning("Telegram connection dropped (%s); retrying in %ss", exc, wait)
+            time.sleep(wait)
 
 
 def _get_config() -> tuple[str, str]:
@@ -60,7 +82,7 @@ def send_message(
 
     request = Request(url, data=body, headers={"Content-Type": "application/json"}, method="POST")
     try:
-        with urlopen(request, timeout=15) as response:
+        with open_with_retry(request, timeout=15) as response:
             result = json.load(response)
         logger.info("Telegram message sent (message_id=%s)", result.get("result", {}).get("message_id"))
         return result

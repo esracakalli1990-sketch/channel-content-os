@@ -16,6 +16,8 @@ set -uo pipefail
 POLL_SECONDS="${POLL_SECONDS:-120}"
 # Stops well inside the six-hour ceiling GitHub kills a job at.
 RUN_SECONDS="${RUN_SECONDS:-19800}" # 5h30m
+# Consecutive failed polls before the chat hears of it (3 x 2 min = ~6 min).
+FAIL_REPORT_AFTER="${FAIL_REPORT_AFTER:-3}"
 BRANCH="${GITHUB_REF_NAME:-main}"
 SELF="${BASH_SOURCE[0]}"
 
@@ -113,6 +115,7 @@ request_ideas() {
 
 deadline=$(( SECONDS + RUN_SECONDS ))
 failing=0
+reported=0
 started_as="$(self_fingerprint)"
 
 echo "Telegram dinleniyor: her ${POLL_SECONDS} saniyede bir, ${RUN_SECONDS} saniye boyunca."
@@ -136,15 +139,22 @@ while (( SECONDS < deadline )); do
     fi
 
     if python -m channel_ops shorts-inbox; then
-        if (( failing )); then
+        if (( reported )); then
             notify "✅ Gelen kutusu tekrar çalışıyor."
-            failing=0
         fi
-    elif (( failing == 0 )); then
-        # Reported once per outage. A message every two minutes would bury the
-        # chat the prompts and publish notices arrive in.
-        notify "⚠️ Gelen kutusu hata verdi — ${RUN_URL:-GitHub Actions}"
-        failing=1
+        failing=0
+        reported=0
+    else
+        failing=$(( failing + 1 ))
+        # A single failed poll is almost always the runner's link to Telegram
+        # dropping for a moment; on 2 December that happened 19 times in one
+        # round and every one cleared on the next poll, flooding the chat with
+        # error/recovered pairs. Report only an outage that outlasts
+        # FAIL_REPORT_AFTER polls, and once per outage.
+        if (( failing >= FAIL_REPORT_AFTER && ! reported )); then
+            notify "⚠️ Gelen kutusu hata verdi — ${RUN_URL:-GitHub Actions}"
+            reported=1
+        fi
     fi
 
     save_state || echo "Durum kaydedilemedi; sonraki turda tekrar denenecek."

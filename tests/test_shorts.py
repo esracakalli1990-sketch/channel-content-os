@@ -2176,3 +2176,53 @@ class ShortBatchTests(unittest.TestCase):
             pending = json.loads(
                 (root / "data" / "shorts_pending.json").read_text("utf-8"))
             self.assertEqual(len(pending), 1)
+
+
+class TelegramRetryTests(unittest.TestCase):
+    def test_dropped_connection_is_retried(self):
+        from unittest import mock
+        from urllib.error import URLError
+        from channel_ops import notifications
+
+        calls = []
+
+        def flaky(request, timeout):
+            calls.append(1)
+            if len(calls) < 3:
+                raise URLError(ConnectionResetError(104, "Connection reset by peer"))
+            return "ok"
+
+        with mock.patch.object(notifications, "urlopen", flaky), \
+                mock.patch.object(notifications.time, "sleep"):
+            self.assertEqual(notifications.open_with_retry("u", timeout=1), "ok")
+        self.assertEqual(len(calls), 3)
+
+    def test_gives_up_after_retries(self):
+        from unittest import mock
+        from urllib.error import URLError
+        from channel_ops import notifications
+
+        def down(request, timeout):
+            raise URLError("down")
+
+        with mock.patch.object(notifications, "urlopen", down), \
+                mock.patch.object(notifications.time, "sleep"):
+            with self.assertRaises(URLError):
+                notifications.open_with_retry("u", timeout=1)
+
+    def test_http_error_is_not_retried(self):
+        from unittest import mock
+        from urllib.error import HTTPError
+        from channel_ops import notifications
+
+        calls = []
+
+        def bad(request, timeout):
+            calls.append(1)
+            raise HTTPError("u", 400, "bad", {}, None)
+
+        with mock.patch.object(notifications, "urlopen", bad), \
+                mock.patch.object(notifications.time, "sleep"):
+            with self.assertRaises(HTTPError):
+                notifications.open_with_retry("u", timeout=1)
+        self.assertEqual(len(calls), 1)

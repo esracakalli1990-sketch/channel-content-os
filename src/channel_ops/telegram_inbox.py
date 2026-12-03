@@ -26,7 +26,7 @@ from urllib.parse import urlencode
 from urllib.request import urlopen
 
 from .config_loader import find_project_root
-from .notifications import TELEGRAM_API
+from .notifications import TELEGRAM_API, open_with_retry
 
 logger = logging.getLogger(__name__)
 
@@ -147,7 +147,7 @@ def _call(method: str, **params: object) -> dict:
         url = f"{url}?{urlencode({k: v for k, v in params.items() if v is not None})}"
 
     try:
-        with urlopen(url, timeout=60) as response:
+        with open_with_retry(url, timeout=60) as response:
             payload = json.load(response)
     except HTTPError as exc:
         raise RuntimeError(f"Telegram {method} failed (HTTP {exc.code})") from exc
