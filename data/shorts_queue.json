@@ -86,5 +86,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-04T11:04:01+00:00",
+    "publish_at": "2026-12-06T17:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIIh2sSne1z58bMirnX8JzLtOvtVhO-AAIUIAACMoqQUEQuAnLZIvk_PQQ",
+    "file_unique_id": "AgADFCAAAjKKkFA",
+    "file_size": 3004473,
+    "caption": "1",
+    "concept": {
+      "shape": "cupped elliptical bivalve pod",
+      "material": "dark patinated copper and aged iron",
+      "internal_detail": "tarnished brass levers and concentric counterweight gears",
+      "button": "a small iron peg protruding from the hinge",
+      "button_short": "the small iron peg at the hinge",
+      "creature": "common snipe",
+      "shell_mechanic": "The cupped bivalve shell separates along its central rusted join and the two curved halves swing apart on their side pins",
+      "emerging_parts": "A long thin hinged beak and four slender jointed legs",
+      "signature_move": "its slender hinged brass beak pivots downward on its pivot pin and snaps shut once with a sharp click",
+      "turkish": "common snipe: Bataklik çullugu (uzun gagali, sulak alanlarda yasayan kus) — çukur eliptik iki kapakli kovan, koyu patinali bakir ve eskitilmis demir"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
