@@ -137,7 +137,6 @@
     "bighorn sheep",
     "jellyfish",
     "pocket watch",
-    "common snipe",
     "horned guan",
     "spectacled caiman",
     "yellow boxfish",
@@ -246,7 +245,6 @@
     "hoatzin",
     "smooth newt",
     "flounder",
-    "northern cardinal",
     "gentoo penguin",
     "european robin",
     "marsh frog",
@@ -282,7 +280,9 @@
     "little bustard",
     "pine marten",
     "sandpiper",
-    "nuthatch"
+    "nuthatch",
+    "common snipe",
+    "northern cardinal"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -475,7 +475,6 @@
     "tapered oval casing",
     "creased folding fan",
     "beveled ovate monocoque",
-    "tapered asymmetric bulb",
     "flattened ovoid pod",
     "ribbed boat hull",
     "cupped elliptical pod",
@@ -493,6 +492,7 @@
     "hollow teardrop cylinder",
     "smooth heavy walnut pod",
     "facetted biconical nugget",
-    "cupped elliptical bivalve pod"
+    "cupped elliptical bivalve pod",
+    "tapered asymmetric bulb"
   ]
 }
