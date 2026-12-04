@@ -42,5 +42,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-04T08:26:29+00:00",
+    "publish_at": "2026-12-05T17:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIIgGsSeSj7DpSp61xyYlc4jKPGtiaQAAKiHwACMoqQUD0u0D9-fip0PQQ",
+    "file_unique_id": "AgADoh8AAjKKkFA",
+    "file_size": 2746672,
+    "caption": "1",
+    "concept": {
+      "shape": "facetted biconical nugget",
+      "material": "antique yellow brass and oxidized silver",
+      "internal_detail": "fine brass gear trains and miniature counterweights",
+      "button": "a protruding silver collar around the waist",
+      "button_short": "the protruding silver collar around the waist",
+      "creature": "sandpiper",
+      "shell_mechanic": "The biconical nugget splits open into four hinged triangular leaves that flare outward",
+      "emerging_parts": "A long slender hinged beak and two articulated slender legs",
+      "signature_move": "its hinged silver beak dips down on its neck pivot and snaps back up with a metallic click",
+      "turkish": "sandpiper: Kumluk culhasi (Kiyilarda ve sulak alanlarda kosan kucuk kus) — faketli bikonik kulce, antik sari pirinc ve okside gumus"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
