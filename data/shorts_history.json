@@ -282,7 +282,9 @@
     "common snipe",
     "northern cardinal",
     "marine iguana",
-    "baleen whale"
+    "baleen whale",
+    "african bullfrog",
+    "common swift"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -493,6 +495,8 @@
     "cupped elliptical bivalve pod",
     "tapered asymmetric bulb",
     "smooth concave pod",
-    "ribbed toroidal ring"
+    "ribbed toroidal ring",
+    "blunt ovate dome",
+    "beveled lancet wedge"
   ]
 }
