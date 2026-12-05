@@ -1,27 +1,5 @@
 [
   {
-    "queued_at": "2026-12-04T08:28:31+00:00",
-    "publish_at": "2026-12-05T23:00:00+00:00",
-    "file_id": "BAACAgQAAxkBAAIIgmsSeUU3TrDhryXtlP-XrSXlDbduAAKjHwACMoqQUJIwyAR0gYHbPQQ",
-    "file_unique_id": "AgADox8AAjKKkFA",
-    "file_size": 3037070,
-    "caption": "2",
-    "concept": {
-      "shape": "cupped elliptical bivalve pod",
-      "material": "dark oxidized iron and hammered copper",
-      "internal_detail": "burnished brass gears, delicate coiled mainsprings, and copper linkages",
-      "button": "a small projecting iron lever set into the hinge of the shell",
-      "button_short": "the small projecting iron lever",
-      "creature": "nuthatch",
-      "shell_mechanic": "The cupped elliptical iron halves swing outward on their copper hinge pins",
-      "emerging_parts": "Two jointed copper legs, a tapered beak assembly, and folded brass tail feathers",
-      "signature_move": "its hinged brass beak assembly pivots forward on its pin and snaps shut once with a sharp metal click",
-      "turkish": "nuthatch: Sivali goguslu sivri gagalifing kus (Agac govdesinde yasayan, bocek yiyen otsu kus) — cukur eliptik ikikitli kabuk, koyu oksitlenmis demir ve dovulmus bakir"
-    },
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
-  },
-  {
     "queued_at": "2026-12-04T11:04:01+00:00",
     "publish_at": "2026-12-06T17:00:00+00:00",
     "file_id": "BAACAgQAAxkBAAIIh2sSne1z58bMirnX8JzLtOvtVhO-AAIUIAACMoqQUEQuAnLZIvk_PQQ",
