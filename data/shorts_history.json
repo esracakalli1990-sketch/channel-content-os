@@ -284,7 +284,9 @@
     "marine iguana",
     "baleen whale",
     "african bullfrog",
-    "common swift"
+    "common swift",
+    "red-billed toucan",
+    "red-backed fairywren"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -460,7 +462,6 @@
     "faceted biconical spindle",
     "smooth carved nephrite pebble",
     "beveled hexagonal cartridge",
-    "smooth asymmetrical crescent",
     "crested rhomboid nodule",
     "corrugated curved pod",
     "smooth teardrop capsule",
@@ -497,6 +498,8 @@
     "smooth concave pod",
     "ribbed toroidal ring",
     "blunt ovate dome",
-    "beveled lancet wedge"
+    "beveled lancet wedge",
+    "smooth asymmetrical crescent",
+    "slender winged pod"
   ]
 }
