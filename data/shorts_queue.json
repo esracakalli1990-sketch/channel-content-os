@@ -42,5 +42,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-06T00:48:48+00:00",
+    "publish_at": "2026-12-07T17:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIInmsUsJDs84klVqstFoe7tqsnNAQcAAIMIAACwhqpUIfcv2KPWj7iPQQ",
+    "file_unique_id": "AgADDCAAAsIaqVA",
+    "file_size": 2988327,
+    "caption": "1",
+    "concept": {
+      "shape": "blunt ovate dome",
+      "material": "cast iron and aged copper plate with dark verdigris patina",
+      "internal_detail": "interlocking copper drive gears and miniature coiled steel springs",
+      "button": "a single flush copper rivet set into the center of the dome",
+      "button_short": "the flush copper rivet set into the dome",
+      "creature": "african bullfrog",
+      "shell_mechanic": "The domed iron plates split along their central seam and swing outward on lateral hinges",
+      "emerging_parts": "Four folded jointed copper legs and a wide horned jaw assembly",
+      "signature_move": "its dark glass eyes light up orange and its hinged iron lower jaw drops downward on a copper ratchet with a dull click",
+      "turkish": "african bullfrog: Afrika boğa kurbağası (büyük, tıknaz ve yırtıcı bir kurbağa türü) — küt oval kubbe, dökme demir ve eskitilmiş bakır levha"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
