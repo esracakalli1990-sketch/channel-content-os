@@ -1,27 +1,5 @@
 [
   {
-    "queued_at": "2026-12-04T11:06:05+00:00",
-    "publish_at": "2026-12-06T23:00:00+00:00",
-    "file_id": "BAACAgQAAxkBAAIIiWsSniumWhuxr7CiFwnYEKpg6w-zAAIVIAACMoqQUAa7Hert3DufPQQ",
-    "file_unique_id": "AgADFSAAAjKKkFA",
-    "file_size": 2678638,
-    "caption": "2",
-    "concept": {
-      "shape": "tapered asymmetric bulb",
-      "material": "blackened iron and polished gunmetal",
-      "internal_detail": "fine steel hairsprings and miniature brass escapement wheels",
-      "button": "a tiny flush disc on the tapered tail",
-      "button_short": "the tiny flush disc on the tail",
-      "creature": "northern cardinal",
-      "shell_mechanic": "The tapered iron bulb splits open down its upper seam and the side plates fold outward on their pivots",
-      "emerging_parts": "A stout hinged crest plate and two jointed metal wing assemblies",
-      "signature_move": "its stout hinged crest plate tilts forward on its pivot with a crisp click and the wing plates slide outward",
-      "turkish": "northern cardinal: Kirmizi kardinal kusü (tepeli, ötücü agaç kusu) — konik asimetrik ampul, karartilmis demir ve cilali tunç"
-    },
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
-  },
-  {
     "queued_at": "2026-12-06T00:48:48+00:00",
     "publish_at": "2026-12-07T17:00:00+00:00",
     "file_id": "BAACAgQAAxkBAAIInmsUsJDs84klVqstFoe7tqsnNAQcAAIMIAACwhqpUIfcv2KPWj7iPQQ",
