@@ -64,5 +64,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-06T00:50:51+00:00",
+    "publish_at": "2026-12-07T23:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIIoGsUsPwhGTJLmft1eyJLTQoAAZ5_WgACDSAAAsIaqVBOrkXn3R11gD0E",
+    "file_unique_id": "AgADDSAAAsIaqVA",
+    "file_size": 2791200,
+    "caption": "2",
+    "concept": {
+      "shape": "beveled lancet wedge",
+      "material": "burnished blackened steel and polished dark walnut",
+      "internal_detail": "nested steel sprockets and delicate hairspring escapements",
+      "button": "a recessed dark horn stud centered along the top ridge",
+      "button_short": "the recessed dark horn stud along the ridge",
+      "creature": "common swift",
+      "shell_mechanic": "The blackened steel mantle slides forward along twin guide rails",
+      "emerging_parts": "Two long articulated wing frames and a notched caudal fork",
+      "signature_move": "its segmented steel wings sweep backward on their pivot brackets and lock into a swept dihedral angle with a crisp metallic snap",
+      "turkish": "common swift: Ebabil (uzun kanatlı, havada çok hızlı uçan göçmen kuş) — pahlı neşter takoz, perdahlanmış karartılmış çelik ve koyu ceviz ağacı"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
