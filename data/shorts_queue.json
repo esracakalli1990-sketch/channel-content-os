@@ -86,5 +86,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-07T08:22:52+00:00",
+    "publish_at": "2026-12-09T17:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIIr2sWbMbki5cnzXWCmlzUxMy9F1SYAAK4LwACIB-5UH31lGJ1PpDSPQQ",
+    "file_unique_id": "AgADuC8AAiAfuVA",
+    "file_size": 3231001,
+    "caption": "1",
+    "concept": {
+      "shape": "smooth asymmetrical crescent",
+      "material": "dark cast iron and aged copper",
+      "internal_detail": "coiled steel hairsprings and tiny brass cogs",
+      "button": "a round copper pressure pad",
+      "button_short": "the round copper pressure pad",
+      "creature": "red-billed toucan",
+      "shell_mechanic": "The crescent casing splits along its central ridge and the two curved halves slide outward on tracks",
+      "emerging_parts": "A long curved beak assembly and two jointed wing bars",
+      "signature_move": "its ruby glass eyes glow red and its massive hinged bill pivots upward once on its pin",
+      "turkish": "red-billed toucan: Kirmizi gagali tukan (Tropik ormanlarda yasayan, buyuk gagali kus) — asimetrik hilal, koyu dokme demir ve eskitilmis bakir"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
