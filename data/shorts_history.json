@@ -287,7 +287,8 @@
     "common swift",
     "red-billed toucan",
     "red-backed fairywren",
-    "marsh turtle"
+    "marsh turtle",
+    "snow leopard"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -367,7 +368,6 @@
     "broad bilobed plaque",
     "chamfered square cuboid",
     "stepped pyramidal spire",
-    "ribbed drop pod",
     "keeled lancet bar",
     "ribbed cylindrical pod",
     "canted parabolic shell",
@@ -501,6 +501,7 @@
     "beveled lancet wedge",
     "smooth asymmetrical crescent",
     "slender winged pod",
-    "flattened ovoid pod"
+    "flattened ovoid pod",
+    "ribbed drop pod"
   ]
 }
