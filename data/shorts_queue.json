@@ -1,27 +1,5 @@
 [
   {
-    "queued_at": "2026-12-06T00:52:53+00:00",
-    "publish_at": "2026-12-08T17:00:00+00:00",
-    "file_id": "BAACAgQAAxkBAAIIomsUsXahQbbjoz8GM_lb97oJfsL0AAIOIAACwhqpULoOuCLbJsdoPQQ",
-    "file_unique_id": "AgADDiAAAsIaqVA",
-    "file_size": 2434513,
-    "caption": "Marine Iguana",
-    "concept": {
-      "shape": "smooth concave pod",
-      "material": "oxidized copper and dark iron",
-      "internal_detail": "layered brass plates and delicate coiled hairsprings",
-      "button": "a tiny blackened steel stud flush with the rim",
-      "button_short": "the blackened steel stud",
-      "creature": "marine iguana",
-      "shell_mechanic": "The smooth concave pod splits down its dorsal ridge and folds outward like twin iron leaves",
-      "emerging_parts": "A short spiky crest and four jointed stubby legs",
-      "signature_move": "its jointed steel head pivots sideways on its neck pin with a sharp click, and its jaw plates part and snap back together",
-      "turkish": "marine iguana: Deniz iguanasi (Galapagos adalarinda yasayan, kayalarda dolasan surungen) —ukuksuz ic bukey kabuk, oksitlenmis bakir ve koyu demir"
-    },
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
-  },
-  {
     "queued_at": "2026-12-06T00:54:57+00:00",
     "publish_at": "2026-12-08T23:00:00+00:00",
     "file_id": "BAACAgQAAxkBAAIIpGsUsfbr0hkrMXBNJDhbaCuP_iJAAAIPIAACwhqpUKrmt4vFYo8IPQQ",
