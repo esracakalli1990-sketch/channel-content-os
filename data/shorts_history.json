@@ -288,7 +288,9 @@
     "red-billed toucan",
     "red-backed fairywren",
     "marsh turtle",
-    "snow leopard"
+    "snow leopard",
+    "mountain tapir",
+    "axle-blenny"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -502,6 +504,8 @@
     "smooth asymmetrical crescent",
     "slender winged pod",
     "flattened ovoid pod",
-    "ribbed drop pod"
+    "ribbed drop pod",
+    "canted pentagonal pod",
+    "fluted pearlescent brass cylinder"
   ]
 }
