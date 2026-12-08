@@ -1,27 +1,5 @@
 [
   {
-    "queued_at": "2026-12-06T00:54:57+00:00",
-    "publish_at": "2026-12-08T23:00:00+00:00",
-    "file_id": "BAACAgQAAxkBAAIIpGsUsfbr0hkrMXBNJDhbaCuP_iJAAAIPIAACwhqpUKrmt4vFYo8IPQQ",
-    "file_unique_id": "AgADDyAAAsIaqVA",
-    "file_size": 2475905,
-    "caption": "baleen whale",
-    "concept": {
-      "shape": "ribbed toroidal ring",
-      "material": "polished pewter and blackened brass",
-      "internal_detail": "concentric gear tracks and vibrating steel reeds",
-      "button": "a small fluted silver toggle set into the inner curve",
-      "button_short": "the fluted silver toggle",
-      "creature": "baleen whale",
-      "shell_mechanic": "The ribbed toroidal ring parts along its central seam and expands outward into two flanged halves",
-      "emerging_parts": "A long tapered tail fluke and two broad hinged flippers",
-      "signature_move": "its massive tail fluke ratchets upward on its internal pivot, and its ventral throat plates slide open and click shut",
-      "turkish": "baleen whale: Balina (Okyanuslarda yasayan, devasa boyutlu deniz memelisi) — kaburgali halka seklinde halka, parlak kalay ve karartilmis pirinc"
-    },
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
-  },
-  {
     "queued_at": "2026-12-07T08:22:52+00:00",
     "publish_at": "2026-12-09T17:00:00+00:00",
     "file_id": "BAACAgQAAxkBAAIIr2sWbMbki5cnzXWCmlzUxMy9F1SYAAK4LwACIB-5UH31lGJ1PpDSPQQ",
