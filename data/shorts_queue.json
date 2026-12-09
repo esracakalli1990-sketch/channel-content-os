@@ -1,27 +1,5 @@
 [
   {
-    "queued_at": "2026-12-07T08:24:55+00:00",
-    "publish_at": "2026-12-09T23:00:00+00:00",
-    "file_id": "BAACAgQAAxkBAAIIsWsWbO8t6URHjIn6hQABwk0AAfw0IzsAArkvAAIgH7lQJW2M8sjMFNY9BA",
-    "file_unique_id": "AgADuS8AAiAfuVA",
-    "file_size": 3279060,
-    "caption": "2",
-    "concept": {
-      "shape": "slender winged pod",
-      "material": "dark forged iron and oxidized copper wire",
-      "internal_detail": "minutely etched brass gear trains and coiled silver hairsprings",
-      "button": "a small raised steel stud set into the ribbed base",
-      "button_short": "the small raised steel stud",
-      "creature": "red-backed fairywren",
-      "shell_mechanic": "The elongated iron halves split along their spine and fold downward to form the lower tail plates",
-      "emerging_parts": "Two jointed wire legs and a small articulated beak assembly",
-      "signature_move": "its tiny copper eye rivets glow pale amber and its hinged beak plates open and close once with a dry click",
-      "turkish": "red-backed fairywren: Kirmizi sirtli peri caykani (Avustralya'da yasayan, uzun kuyruklu otuscu kus) — ince kanatli kosa, koyu dovme demir ve oksitlenmis bakir tel"
-    },
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
-  },
-  {
     "queued_at": "2026-12-09T06:52:13+00:00",
     "publish_at": "2026-12-10T17:00:00+00:00",
     "file_id": "BAACAgQAAxkBAAIIy2sY-n-ObQW_GCyvXhrRdWeN3gy1AAJxHwACeTzIUF_sIsBQ36Z2PQQ",
