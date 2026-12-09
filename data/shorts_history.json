@@ -182,7 +182,6 @@
     "woodpecker",
     "sun bear",
     "green iguana",
-    "red fox",
     "pufferfish",
     "mountain goat",
     "harbor seal",
@@ -262,7 +261,6 @@
     "grey seal",
     "chameleon",
     "short-tailed albatross",
-    "bottlenose dolphin",
     "tripodfish",
     "gharial",
     "great spotted woodpecker",
@@ -290,7 +288,9 @@
     "marsh turtle",
     "snow leopard",
     "mountain tapir",
-    "axle-blenny"
+    "axle-blenny",
+    "red fox",
+    "bottlenose dolphin"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -495,7 +495,6 @@
     "hollow teardrop cylinder",
     "smooth heavy walnut pod",
     "facetted biconical nugget",
-    "cupped elliptical bivalve pod",
     "tapered asymmetric bulb",
     "smooth concave pod",
     "ribbed toroidal ring",
@@ -506,6 +505,7 @@
     "flattened ovoid pod",
     "ribbed drop pod",
     "canted pentagonal pod",
-    "fluted pearlescent brass cylinder"
+    "fluted pearlescent brass cylinder",
+    "cupped elliptical bivalve pod"
   ]
 }
