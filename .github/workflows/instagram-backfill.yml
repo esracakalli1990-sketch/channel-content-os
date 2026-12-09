@@ -1,0 +1,67 @@
+name: Instagram arşiv paylaşımı
+
+# 5 Kasım–9 Aralık arası Instagram token'ı ölüydü; ~70 video yalnızca
+# YouTube'a gitti. Hepsini birden basmak spam gibi görünür, yeni videoların
+# erişimini de düşürür. Bu iş günde BİR tane paylaşıyor: YouTube'da en çok
+# izlenenden başlayarak, iki YouTube yayını (20:00 ve 02:00 TR) arasında,
+# 14:00 TR civarı. Cron geç gelirse 09–15 UTC dışında hiçbir şey yapmaz.
+# İlerleme data/instagram_backfill.json'da; liste bitince iş kendiliğinden
+# boşa döner.
+on:
+  schedule:
+    - cron: "43 10 * * *" # ~13:43 TRT
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Saat ve günde-bir kuralını yok say"
+        type: boolean
+        default: false
+
+concurrency:
+  group: instagram-backfill
+  cancel-in-progress: false
+
+permissions:
+  contents: write # ilerleme dosyası + klibi geçici yayınlamak için release
+
+jobs:
+  paylas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sıradaki arşiv videosunu Instagram'a paylaş
+        env:
+          PYTHONPATH: src
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          if [ "${{ inputs.force }}" = "true" ]; then
+            python -m channel_ops instagram-backfill --force
+          else
+            python -m channel_ops instagram-backfill
+          fi
+
+      - name: İlerlemeyi kaydet
+        run: |
+          git add data/instagram_backfill.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "chore: instagram arşiv paylaşımı ilerlemesi"
+          for wait in 0 5 15 30; do
+            sleep "$wait"
+            git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0
+          done
+          exit 1

@@ -103,6 +103,13 @@ def build_parser() -> argparse.ArgumentParser:
         help="Queue any video waiting in Telegram and publish whatever is due",
     )
 
+    backfill = subparsers.add_parser(
+        "instagram-backfill",
+        help="Post one Short that missed Instagram (most-watched first)",
+    )
+    backfill.add_argument("--force", action="store_true",
+                          help="Ignore the start date, time window and once-a-day rule")
+
     subparsers.add_parser(
         "shorts-resend",
         help="Re-render the unused concepts with the current template and resend them",
@@ -286,6 +293,12 @@ def main() -> None:
             return
         for record in records:
             print(f"Uploaded {record['creature']}: {record['youtube_url']}")
+
+    elif args.command == "instagram-backfill":
+        from .instagram_backfill import run
+        posted = run(root, force=args.force)
+        if posted:
+            print(f"Posted {posted['creature']}: {posted['instagram_url']}")
 
     elif args.command == "shorts-resend":
         from .shorts_pipeline import resend_pending

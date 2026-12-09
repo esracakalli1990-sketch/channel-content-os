@@ -2226,3 +2226,36 @@ class TelegramRetryTests(unittest.TestCase):
             with self.assertRaises(HTTPError):
                 notifications.open_with_retry("u", timeout=1)
         self.assertEqual(len(calls), 1)
+
+
+class InstagramBackfillTests(unittest.TestCase):
+    def _rec(self, vid, day, **extra):
+        rec = {"youtube_video_id": vid, "published_at": f"{day}T17:00:00+00:00",
+               "file_id": "f" + vid, "instagram_caption": "c"}
+        rec.update(extra)
+        return rec
+
+    def test_candidates_are_the_gap_videos_not_yet_on_instagram(self):
+        from channel_ops.instagram_backfill import candidates
+        published = [
+            self._rec("old", "2026-11-04"),
+            self._rec("ok", "2026-11-20"),
+            self._rec("had_ig", "2026-11-21", instagram_media_id="9"),
+            self._rec("hidden", "2026-11-22", hidden=True),
+            self._rec("done", "2026-11-23"),
+        ]
+        got = candidates(published, {"posted": {"done": {}}})
+        self.assertEqual([r["youtube_video_id"] for r in got], ["ok"])
+
+    def test_most_watched_goes_first(self):
+        from channel_ops.instagram_backfill import rank
+        recs = [self._rec("a", "2026-11-10"), self._rec("b", "2026-11-11")]
+        self.assertEqual(rank(recs, {"a": 5, "b": 900})[0]["youtube_video_id"], "b")
+
+    def test_only_posts_between_the_youtube_slots_from_the_start_date(self):
+        from datetime import UTC, datetime
+        from channel_ops.instagram_backfill import _due
+        self.assertTrue(_due(datetime(2026, 12, 10, 11, tzinfo=UTC), False))
+        self.assertEqual(_due(datetime(2026, 12, 11, 11, tzinfo=UTC), False), "")
+        self.assertTrue(_due(datetime(2026, 12, 11, 16, tzinfo=UTC), False))
+        self.assertEqual(_due(datetime(2026, 12, 10, 16, tzinfo=UTC), True), "")
