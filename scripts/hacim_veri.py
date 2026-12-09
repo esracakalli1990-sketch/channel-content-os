@@ -14,8 +14,8 @@ from __future__ import annotations
 
 from channel_ops.channel_data import load_records, rows
 
-FIRST_DAY = "2026-10-01"
-LAST_DAY = "2026-11-30"
+FIRST_DAY = "2026-10-15"
+LAST_DAY = "2026-12-31"
 DAYS = 90
 
 
