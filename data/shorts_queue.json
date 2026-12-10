@@ -108,5 +108,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-10T09:15:54+00:00",
+    "publish_at": "2026-12-12T23:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAII4WsabVCRdCrQqvUzvX9i3xgivgeXAALIHwACeTzQUFhQZGQMx7EAAT0E",
+    "file_unique_id": "AgADyB8AAnk80FA",
+    "file_size": 3350810,
+    "caption": "bottlenose dolphin",
+    "concept": {
+      "shape": "cupped elliptical bivalve pod",
+      "material": "dark cast iron with gold leaf accents",
+      "internal_detail": "fine steel pivot levers and micro balance springs",
+      "button": "a low obsidian toggle switch on the side rim",
+      "button_short": "the low obsidian toggle switch",
+      "creature": "bottlenose dolphin",
+      "shell_mechanic": "The upper and lower pod halves hinge apart vertically along a central spine",
+      "emerging_parts": "A tapered snout assembly, two swept pectoral fins, and a vertical tail fluke",
+      "signature_move": "its swept metal snout pivots upward on its hinge pin and its tail fluke flexes downward once with a sharp metallic clack",
+      "turkish": "bottlenose dolphin: Afalina (denizde yasayan, yuzgecli, memeli hayvan) — cukurlastirilmis eliptik iki kabuklu koza, altin varak suslemeli koyu dokme demirden"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
