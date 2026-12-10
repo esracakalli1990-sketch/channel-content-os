@@ -1,27 +1,5 @@
 [
   {
-    "queued_at": "2026-12-09T06:56:18+00:00",
-    "publish_at": "2026-12-10T23:00:00+00:00",
-    "file_id": "BAACAgQAAxkBAAIIzWsY-yCNEWDyE3jxniK_DFMgAaJwAAJyHwACeTzIUNpd9DJaPp3aPQQ",
-    "file_unique_id": "AgADch8AAnk8yFA",
-    "file_size": 3655729,
-    "caption": "2",
-    "concept": {
-      "shape": "fluted pearlescent brass cylinder",
-      "material": "brushed brass and oxidized silver plates",
-      "internal_detail": "interlocking differential gears and oscillating balance wheels",
-      "button": "a tiny sliding brass stud on the base rim",
-      "button_short": "the sliding brass stud",
-      "creature": "axle-blenny",
-      "shell_mechanic": "The ribbed cylindrical casing splits vertically down the center and rolls back in opposite directions",
-      "emerging_parts": "A low elongated dorsal fin, a hinged segmented body, and two tiny pectoral fins",
-      "signature_move": "its jointed dorsal fin plate tilts upward on its pivot and its tail section swings once from side to side",
-      "turkish": "axle-blenny: Aks-blen (Kucuk, kivrak dip balik turu) — oluklu sedefli pirinc silindir, fircalanmis pirinc ve okside gumus levhalar"
-    },
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
-  },
-  {
     "queued_at": "2026-12-10T09:05:43+00:00",
     "publish_at": "2026-12-11T17:00:00+00:00",
     "file_id": "BAACAgQAAxkBAAII22saa1pyDMxAeCnpBHhbo3fkua1pAALEHwACeTzQUGQQ8YafUd1KPQQ",
