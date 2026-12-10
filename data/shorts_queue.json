@@ -1,27 +1,5 @@
 [
   {
-    "queued_at": "2026-12-09T06:52:13+00:00",
-    "publish_at": "2026-12-10T17:00:00+00:00",
-    "file_id": "BAACAgQAAxkBAAIIy2sY-n-ObQW_GCyvXhrRdWeN3gy1AAJxHwACeTzIUF_sIsBQ36Z2PQQ",
-    "file_unique_id": "AgADcR8AAnk8yFA",
-    "file_size": 3532005,
-    "caption": "1",
-    "concept": {
-      "shape": "canted pentagonal pod",
-      "material": "oxidized copper and forged iron",
-      "internal_detail": "burnished brass gears, fine tension springs, and tiny cam followers",
-      "button": "a small projecting iron stud on the lower edge",
-      "button_short": "the small projecting iron stud",
-      "creature": "mountain tapir",
-      "shell_mechanic": "The pentagonal pod splits along its dark copper seams and the four corner plates fold back outward like wings",
-      "emerging_parts": "Four jointed stubby legs, a short snout cylinder, and two small rounded ear plates",
-      "signature_move": "its short snout cylinder pivots up and down once on its pin, and its front right leg lifts and sets down like a single clockwork step",
-      "turkish": "mountain tapir: Dagli tapiri (Guzey Amerika'da yasayan, hortumlu, otobur memeli) — egik besgen koza, oksitlenmis bakir ve dovme demir"
-    },
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
-  },
-  {
     "queued_at": "2026-12-09T06:56:18+00:00",
     "publish_at": "2026-12-10T23:00:00+00:00",
     "file_id": "BAACAgQAAxkBAAIIzWsY-yCNEWDyE3jxniK_DFMgAaJwAAJyHwACeTzIUNpd9DJaPp3aPQQ",
