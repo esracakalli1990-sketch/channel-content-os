@@ -86,5 +86,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-10T09:11:50+00:00",
+    "publish_at": "2026-12-12T17:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAII32sabIj__QzOSxkwqmtVugABrdxIqwACxx8AAnk80FBXHMyfuSErCj0E",
+    "file_unique_id": "AgADxx8AAnk80FA",
+    "file_size": 3739895,
+    "caption": "Red Fox",
+    "concept": {
+      "shape": "fluted pearlescent brass cylinder",
+      "material": "weathered gunmetal and polished copper",
+      "internal_detail": "interlocking brass gear trains and coiled tension springs",
+      "button": "a small raised copper stud set into the base",
+      "button_short": "the small raised copper stud",
+      "creature": "red fox",
+      "shell_mechanic": "The fluted cylindrical casing separates into four curved vertical staves that slide outward along internal guide rails",
+      "emerging_parts": "A hinged angular head, four jointed legs, and a segmented tail assembly",
+      "signature_move": "its hinged bronze head pivots sharply to the left on its neck pin and its segmented tail snaps upward once with a crisp mechanical click",
+      "turkish": "red fox: Kizil tilki (Avrasya'da yasayan, etcil, memeli hayvan) — oluklu sedefli pirinc silindir, hava kosullarina dayanikli tunctan ve parlatilmis bakirdan"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
