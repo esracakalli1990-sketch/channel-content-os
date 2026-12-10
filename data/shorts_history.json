@@ -290,7 +290,9 @@
     "mountain tapir",
     "axle-blenny",
     "red fox",
-    "bottlenose dolphin"
+    "bottlenose dolphin",
+    "greater flamingo",
+    "common wallaroo"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -506,6 +508,8 @@
     "ribbed drop pod",
     "canted pentagonal pod",
     "fluted pearlescent brass cylinder",
-    "cupped elliptical bivalve pod"
+    "cupped elliptical bivalve pod",
+    "cupped circular bowl",
+    "tapered cylindrical canister"
   ]
 }
