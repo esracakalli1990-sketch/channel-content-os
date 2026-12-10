@@ -385,7 +385,12 @@ def send_daily_prompts(
         try:
             notifications.send_message(
                 f"🔁 <b>#{index} yeniden çekilecek</b> — {_escape(pair.concept.creature)}\n"
-                "Önceki yükleme yataydı. Flow'da en-boy oranını <b>9:16</b> seç."
+                # Set by hand when an idea is put back for a reason other than
+                # the landscape uploads this path was first written for.
+                + _escape(entry.get(
+                    "reopen_note",
+                    "Önceki yükleme yataydı. Flow'da en-boy oranını 9:16 seç.",
+                ))
             )
             for part in _split_prompt_message(index, pair):
                 notifications.send_message(part)
