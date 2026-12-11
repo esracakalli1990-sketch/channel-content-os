@@ -86,5 +86,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-11T09:04:37+00:00",
+    "publish_at": "2026-12-13T17:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAII7GsbvFh4CKgjQjfL1w-c7NXDk3ncAAKjIQAChGfhUAze9msotPlRPQQ",
+    "file_unique_id": "AgADoyEAAoRn4VA",
+    "file_size": 3598933,
+    "caption": "1",
+    "concept": {
+      "shape": "flattened ovoid pod",
+      "material": "aged cast brass and blackened steel",
+      "internal_detail": "interlocking bronze gears and tiny steel springs",
+      "button": "a flush brass pin at the pointed end",
+      "button_short": "the flush brass pin",
+      "creature": "marsh turtle",
+      "shell_mechanic": "The domed brass carapace splits cleanly down the middle and slides outward to each side",
+      "emerging_parts": "Four telescopic brass legs and a small pivoted head",
+      "signature_move": "its brass head plate extends forward on its internal rail with a crisp click, and its front right leg lifts and sets down once like a clockwork step",
+      "turkish": "marsh turtle: Bataklik kaplumbagasi (Sulu alanlarda yasayan, sert kabuklu surungen) — yassilasmis yumurta seklinde kovan, eskistirilmis dokme pirinc ve karartilmis celik"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
