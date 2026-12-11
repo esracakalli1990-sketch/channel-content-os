@@ -1,27 +1,5 @@
 [
   {
-    "queued_at": "2026-12-10T09:07:46+00:00",
-    "publish_at": "2026-12-11T23:00:00+00:00",
-    "file_id": "BAACAgQAAxkBAAII3Wsaa5PiV3cggzfUeIFX000YEW6yAALGHwACeTzQUI68klKhXZvJPQQ",
-    "file_unique_id": "AgADxh8AAnk80FA",
-    "file_size": 3928540,
-    "caption": "2",
-    "concept": {
-      "shape": "tapered cylindrical canister",
-      "material": "oxidized copper and forged dark steel",
-      "internal_detail": "interlocking gear trains and vibrating metal reeds",
-      "button": "a flush spring-loaded copper stud on the base",
-      "button_short": "the flush spring-loaded copper stud",
-      "creature": "common wallaroo",
-      "shell_mechanic": "The tapered cylindrical canister unlatches along its vertical seam and the outer metal sheath flares open like a split pod",
-      "emerging_parts": "Two heavy spring-loaded hind legs and a jointed balancing tail",
-      "signature_move": "its heavy steel hind legs lift and strike the palm once with a sharp mechanical thud",
-      "turkish": "common wallaroo: Kaya kangurusu (Avustralya'da yasayan, guclu arka bacaklari olan otcul keseli) — konik silindirik kutu, oksitlenmis bakir ve dovme koyu celik"
-    },
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
-  },
-  {
     "queued_at": "2026-12-10T09:11:50+00:00",
     "publish_at": "2026-12-12T17:00:00+00:00",
     "file_id": "BAACAgQAAxkBAAII32sabIj__QzOSxkwqmtVugABrdxIqwACxx8AAnk80FBXHMyfuSErCj0E",
