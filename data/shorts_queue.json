@@ -1,27 +1,5 @@
 [
   {
-    "queued_at": "2026-12-10T09:05:43+00:00",
-    "publish_at": "2026-12-11T17:00:00+00:00",
-    "file_id": "BAACAgQAAxkBAAII22saa1pyDMxAeCnpBHhbo3fkua1pAALEHwACeTzQUGQQ8YafUd1KPQQ",
-    "file_unique_id": "AgADxB8AAnk80FA",
-    "file_size": 3758751,
-    "caption": "1",
-    "concept": {
-      "shape": "cupped circular bowl",
-      "material": "dark patinated brass and blackened iron",
-      "internal_detail": "clockwork escapement wheels and coiled steel mainsprings",
-      "button": "a small threaded brass thumb screw on the rim",
-      "button_short": "the small threaded brass thumb screw",
-      "creature": "greater flamingo",
-      "shell_mechanic": "The cupped circular bowl splits directly down its center and the two hemispherical metal halves rotate outward on concealed hinges",
-      "emerging_parts": "Long jointed slender legs and an arched serpentine neck",
-      "signature_move": "its hinged copper beak plates swing open and snap shut once on their pivot with a dry metallic click",
-      "turkish": "greater flamingo: Buyuk flamingo (Pembe tuylu, uzun bacakli ve egik gagali sulak alan kusu) — cukur dairesel kase, koyu patinali pirinc ve karartilmis demir"
-    },
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
-  },
-  {
     "queued_at": "2026-12-10T09:07:46+00:00",
     "publish_at": "2026-12-11T23:00:00+00:00",
     "file_id": "BAACAgQAAxkBAAII3Wsaa5PiV3cggzfUeIFX000YEW6yAALGHwACeTzQUI68klKhXZvJPQQ",
