@@ -143,7 +143,6 @@
     "desert rain frog",
     "kiwi",
     "squirrel",
-    "common toad",
     "peafowl",
     "thresher shark",
     "bat",
@@ -277,7 +276,6 @@
     "pine marten",
     "sandpiper",
     "nuthatch",
-    "common snipe",
     "northern cardinal",
     "marine iguana",
     "baleen whale",
@@ -292,7 +290,9 @@
     "red fox",
     "bottlenose dolphin",
     "greater flamingo",
-    "common wallaroo"
+    "common wallaroo",
+    "common snipe",
+    "common toad"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -491,8 +491,6 @@
     "slender bowed arc",
     "flat oblong slab",
     "cupped elliptical bivalve",
-    "creased folding scroll",
-    "ribbed hemispherical dome",
     "flattened ovoid disc",
     "hollow teardrop cylinder",
     "smooth heavy walnut pod",
@@ -510,6 +508,8 @@
     "fluted pearlescent brass cylinder",
     "cupped elliptical bivalve pod",
     "cupped circular bowl",
-    "tapered cylindrical canister"
+    "tapered cylindrical canister",
+    "creased folding scroll",
+    "ribbed hemispherical dome"
   ]
 }
