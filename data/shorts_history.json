@@ -295,7 +295,9 @@
     "common toad",
     "rose-breasted grosbeak",
     "common adder",
-    "red panda"
+    "red panda",
+    "great cormorant",
+    "common wombat"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -514,6 +516,8 @@
     "ribbed hemispherical dome",
     "slender crescent wedge",
     "smooth carved soapstone pebble",
-    "cupped circular bowl"
+    "cupped circular bowl",
+    "slender fusiform ingot",
+    "chamfered barrel vault"
   ]
 }
