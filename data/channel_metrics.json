@@ -432,5 +432,19 @@
     "dead_count": 9,
     "hit_count": 108,
     "shorts_measure": "engaged"
+  },
+  {
+    "at": "2026-12-12T11:42:58+00:00",
+    "subscribers": 12600,
+    "views": 21797169,
+    "videos": 294,
+    "watch_hours": 0.0,
+    "shorts_views_90d": 8653639,
+    "mature_count": 291,
+    "median_views": 5106,
+    "median_retention": 128.9,
+    "dead_count": 7,
+    "hit_count": 113,
+    "shorts_measure": "engaged"
   }
 ]
