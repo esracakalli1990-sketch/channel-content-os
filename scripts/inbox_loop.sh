@@ -113,6 +113,26 @@ request_ideas() {
     fi
 }
 
+# The Instagram backlog job (instagram-backfill.yml) is on a 10:43 UTC cron,
+# but GitHub fired it at 03:4x on both 11 and 12 December, outside the window
+# it posts in, so nothing went out. This loop is awake all day: ask for it
+# once a UTC day inside the window. The job itself still refuses a second
+# post on the same day, so an extra request costs nothing.
+BACKFILL_FROM_UTC="${BACKFILL_FROM_UTC:-1045}"
+BACKFILL_UNTIL_UTC="${BACKFILL_UNTIL_UTC:-1400}"
+backfill_requested=""
+request_backfill() {
+    local now today
+    now=$(date -u +%H%M)
+    today=$(date -u +%F)
+    (( 10#$now >= 10#$BACKFILL_FROM_UTC && 10#$now < 10#$BACKFILL_UNTIL_UTC )) || return 0
+    [ "$backfill_requested" = "$today" ] && return 0
+    if gh workflow run instagram-backfill.yml --ref "$BRANCH" > /dev/null 2>&1; then
+        echo "Instagram arşiv paylaşımı istendi."
+        backfill_requested="$today"
+    fi
+}
+
 deadline=$(( SECONDS + RUN_SECONDS ))
 failing=0
 reported=0
@@ -159,6 +179,7 @@ while (( SECONDS < deadline )); do
 
     save_state || echo "Durum kaydedilemedi; sonraki turda tekrar denenecek."
     request_ideas
+    request_backfill
     request_successor
     sleep "$POLL_SECONDS"
 done
