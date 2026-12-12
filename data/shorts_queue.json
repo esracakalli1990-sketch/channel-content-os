@@ -73,16 +73,16 @@
     "file_size": 3633615,
     "caption": "Snow leopar",
     "concept": {
-      "shape": "cupped circular bowl",
-      "material": "weathered gunmetal with silver inlay",
-      "internal_detail": "coiled escapement springs and interlinked brass cams",
-      "button": "a small raised steel stud at the rim",
-      "button_short": "the small raised steel stud",
-      "creature": "red panda",
-      "shell_mechanic": "The circular bowl splits into two halves that slide outward on parallel steel tracks",
-      "emerging_parts": "A ringed tail segment and two jointed forelegs",
-      "signature_move": "its ringed tail segment swings once from side to side on its basal pivot with a dry click",
-      "turkish": "red panda: Kirmizi panda (Asya'da yasayan, uzun kuyruklu agac memelisi) — cukurlastirilmis dairesel tas, eskitilmis dokme demir ve gumus kakma"
+      "shape": "ribbed drop pod",
+      "material": "antique pewter and darkened silver",
+      "internal_detail": "interlocking silver gears and tiny polished counterweights",
+      "button": "a smooth inlaid pewter disc on the top face",
+      "button_short": "the smooth inlaid pewter disc on the top face",
+      "creature": "snow leopard",
+      "shell_mechanic": "The ridged pewter housing separates down its center and rolls outward to both sides",
+      "emerging_parts": "Four jointed metallic legs, a short hinged tail, and a compact head plate",
+      "signature_move": "its hinged head plate pivots sharply toward the camera on its neck pin and its silver tail clicks upward once",
+      "turkish": "snow leopard: Kar leopari (Daglarda yasayan, benekli kurkleri olan buyuk kedi) — kaburgali damla kapsul, antik kalay ve karartilmis gumus"
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
