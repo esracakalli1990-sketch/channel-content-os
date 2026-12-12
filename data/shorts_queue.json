@@ -108,5 +108,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-12T11:16:08+00:00",
+    "publish_at": "2026-12-14T23:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIJAWsdLJlHXOrwo38VNYqQMBNeozwpAAIiIAACTrXwUALr9lbTBBmTPQQ",
+    "file_unique_id": "AgADIiAAAk618FA",
+    "file_size": 3821113,
+    "caption": "2",
+    "concept": {
+      "shape": "cupped circular bowl",
+      "material": "weathered gunmetal with silver inlay",
+      "internal_detail": "coiled escapement springs and interlinked brass cams",
+      "button": "a small raised steel stud at the rim",
+      "button_short": "the small raised steel stud",
+      "creature": "red panda",
+      "shell_mechanic": "The circular bowl splits into two halves that slide outward on parallel steel tracks",
+      "emerging_parts": "A ringed tail segment and two jointed forelegs",
+      "signature_move": "its ringed tail segment swings once from side to side on its basal pivot with a dry click",
+      "turkish": "red panda: Kirmizi panda (Asya'da yasayan, uzun kuyruklu agac memelisi) — cukurlastirilmis dairesel tas, eskitilmis dokme demir ve gumus kakma"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
