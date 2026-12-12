@@ -293,7 +293,9 @@
     "common wallaroo",
     "common snipe",
     "common toad",
-    "rose-breasted grosbeak"
+    "rose-breasted grosbeak",
+    "common adder",
+    "red panda"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -450,7 +452,6 @@
     "canted quadrilateral block",
     "fluted oblate disc",
     "curved asymmetrical pod",
-    "smooth carved soapstone pebble",
     "grooved rhombic cassette",
     "chamfered octagonal block",
     "ribbed rectangular case",
@@ -508,10 +509,11 @@
     "canted pentagonal pod",
     "fluted pearlescent brass cylinder",
     "cupped elliptical bivalve pod",
-    "cupped circular bowl",
     "tapered cylindrical canister",
     "creased folding scroll",
     "ribbed hemispherical dome",
-    "slender crescent wedge"
+    "slender crescent wedge",
+    "smooth carved soapstone pebble",
+    "cupped circular bowl"
   ]
 }
