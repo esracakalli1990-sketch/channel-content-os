@@ -33,6 +33,8 @@ name: Shorts — araçlar
 #   competitors   : aynı formatta yayın yapan kanalları bulur; son
 #                   videolarının izlenme, konu ve yorumlarını okur.
 #                   Salt okunur, ~900 kota birimi.
+#   thumbnail-short-test: TEK bir Short'a API ile kapak koymayı dener
+#              (video_id girilir); kabul edilip edilmediğini yazar.
 #   audit    : her videonun ve her günün ham verisini JSON olarak loga
 #              basar; "bu değişiklik işe yaradı mı" sorusu ancak tam
 #              veriyle cevaplanıyor, telefona giden rapor son on videoyu
@@ -46,7 +48,12 @@ on:
         type: choice
         options: [resend, audience, channel, audit, thumbnail, thumbnail-preview,
                   backfill-dry, backfill-one, backfill-batch, backfill-all,
-                  ypp-preflight, export-dataset, ig-check, market, competitors]
+                  ypp-preflight, export-dataset, ig-check, market, competitors,
+                  thumbnail-short-test]
+      video_id:
+        description: "thumbnail-short-test için YouTube video kimliği"
+        required: false
+        type: string
 
 concurrency:
   group: shorts-tools
@@ -89,7 +96,9 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           GH_SECRET_TOKEN: ${{ secrets.GH_SECRET_TOKEN }}
         run: |
-          if [ "${{ inputs.job }}" = "competitors" ]; then
+          if [ "${{ inputs.job }}" = "thumbnail-short-test" ]; then
+            python scripts/short_thumbnail_test.py "${{ inputs.video_id }}"
+          elif [ "${{ inputs.job }}" = "competitors" ]; then
             python scripts/competitor_scan.py
           elif [ "${{ inputs.job }}" = "market" ]; then
             python scripts/market_scan.py
