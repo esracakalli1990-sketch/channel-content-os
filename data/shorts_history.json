@@ -1,7 +1,5 @@
 {
   "creatures": [
-    "garden snail",
-    "water strider",
     "emperor scorpion",
     "moth",
     "scorpion",
@@ -299,7 +297,9 @@
     "great cormorant",
     "common wombat",
     "broad-nosed caiman",
-    "pacific seadevil"
+    "pacific seadevil",
+    "red junglefowl",
+    "king eider"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -521,6 +521,8 @@
     "slender fusiform ingot",
     "chamfered barrel vault",
     "cupped elliptical bivalve",
-    "slender convex crescent"
+    "slender convex crescent",
+    "heavy cast iron bivalve husk",
+    "faceted beryl-cut polyhedron"
   ]
 }
