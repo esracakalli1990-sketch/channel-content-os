@@ -297,7 +297,9 @@
     "common adder",
     "red panda",
     "great cormorant",
-    "common wombat"
+    "common wombat",
+    "broad-nosed caiman",
+    "pacific seadevil"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -494,7 +496,6 @@
     "corrugated oval pod",
     "slender bowed arc",
     "flat oblong slab",
-    "cupped elliptical bivalve",
     "flattened ovoid disc",
     "hollow teardrop cylinder",
     "smooth heavy walnut pod",
@@ -518,6 +519,8 @@
     "smooth carved soapstone pebble",
     "cupped circular bowl",
     "slender fusiform ingot",
-    "chamfered barrel vault"
+    "chamfered barrel vault",
+    "cupped elliptical bivalve",
+    "slender convex crescent"
   ]
 }
