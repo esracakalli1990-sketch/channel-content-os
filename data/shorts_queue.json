@@ -1,27 +1,5 @@
 [
   {
-    "queued_at": "2026-12-12T10:49:55+00:00",
-    "publish_at": "2026-12-13T23:00:00+00:00",
-    "file_id": "BAACAgQAAxkBAAII_WsdJsfQ1iDpny7_BZdYGcZN6YYTAAIZIAACTrXwULjcr9-d0ZqXPQQ",
-    "file_unique_id": "AgADGSAAAk618FA",
-    "file_size": 3633615,
-    "caption": "Snow leopar",
-    "concept": {
-      "shape": "ribbed drop pod",
-      "material": "antique pewter and darkened silver",
-      "internal_detail": "interlocking silver gears and tiny polished counterweights",
-      "button": "a smooth inlaid pewter disc on the top face",
-      "button_short": "the smooth inlaid pewter disc on the top face",
-      "creature": "snow leopard",
-      "shell_mechanic": "The ridged pewter housing separates down its center and rolls outward to both sides",
-      "emerging_parts": "Four jointed metallic legs, a short hinged tail, and a compact head plate",
-      "signature_move": "its hinged head plate pivots sharply toward the camera on its neck pin and its silver tail clicks upward once",
-      "turkish": "snow leopard: Kar leopari (Daglarda yasayan, benekli kurkleri olan buyuk kedi) — kaburgali damla kapsul, antik kalay ve karartilmis gumus"
-    },
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
-  },
-  {
     "queued_at": "2026-12-12T10:58:00+00:00",
     "publish_at": "2026-12-14T17:00:00+00:00",
     "file_id": "BAACAgQAAxkBAAII_2sdKHayj4pPgDNIi4OubcbXc8uZAAIcIAACTrXwUL2JkGBP3NuJPQQ",
