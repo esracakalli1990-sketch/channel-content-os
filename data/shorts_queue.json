@@ -86,5 +86,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-13T06:52:45+00:00",
+    "publish_at": "2026-12-15T17:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIJDGseQHamSY6Gcb1UuJJtpp4gWVyUAAJEIAACTrX4UJQ02AmiCncLPQQ",
+    "file_unique_id": "AgADRCAAAk61-FA",
+    "file_size": 3602137,
+    "caption": "1",
+    "concept": {
+      "shape": "slender fusiform ingot",
+      "material": "blackened steel and burnished copper",
+      "internal_detail": "interlocking brass spur gears and miniature tension springs",
+      "button": "a domed copper rivet button set flush into the dorsal ridge",
+      "button_short": "the domed copper rivet button on the dorsal ridge",
+      "creature": "great cormorant",
+      "shell_mechanic": "The blackened steel hull halves separate down the dorsal seam and swing outward to form long segmented wings",
+      "emerging_parts": "A slender jointed neck with a hooked beak and two webbed brass feet",
+      "signature_move": "its neck pivots forward on a copper ball joint with a click and its hooked beak plates snap shut twice",
+      "turkish": "great cormorant: Karabatak (suya dalarak balik avlayan iri deniz kusu) — ince mekik ingot, karartilmis celik ve perdahli bakir"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
