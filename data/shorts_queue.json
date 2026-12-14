@@ -108,5 +108,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-14T09:15:15+00:00",
+    "publish_at": "2026-12-16T23:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIJIWsfs2O00jFj8HrP78igKSuJv0CHAAKxIgACHTYBUSLpO0bX30z7PQQ",
+    "file_unique_id": "AgADsSIAAh02AVE",
+    "file_size": 3461871,
+    "caption": "1",
+    "concept": {
+      "shape": "tapered asymmetric cone",
+      "material": "weathered wrought iron with verdigris highlights",
+      "internal_detail": "interlocking bronze gears and slender oscillating linkages",
+      "button": "a small raised iron rivet near the pointed tip",
+      "button_short": "the small raised iron rivet near the pointed tip",
+      "creature": "mourning gecko",
+      "shell_mechanic": "The conical iron hull splits longitudinally down its side and swings outward in two curved segments",
+      "emerging_parts": "Four jointed limb struts and a flat articulating head plate",
+      "signature_move": "its hinged flat head pivots slowly from left to right on its neck pin with a subtle click",
+      "turkish": "mourning gecko: Yas tutan geko (Kucuk, hizli tirmanici surungen) — daralan asimetrik koni, hava kosullarina dayanikli dovme demir ve yesil pas tonlari"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
