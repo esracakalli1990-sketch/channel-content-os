@@ -152,5 +152,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-14T20:46:01+00:00",
+    "publish_at": "2026-12-18T17:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIJM2sgVUjJTJB9oyKx7zm1eGWnZPSfAALQIwACHTYBUeQgDtHU32yvPQQ",
+    "file_unique_id": "AgAD0CMAAh02AVE",
+    "file_size": 3601410,
+    "caption": "common snipe",
+    "concept": {
+      "shape": "creased folding scroll",
+      "material": "aged bronze and dark walnut wood",
+      "internal_detail": "interlocking brass gear trains and polished steel linkages",
+      "button": "a small raised copper stud near the hinged corner",
+      "button_short": "the small raised copper stud near the corner",
+      "creature": "common snipe",
+      "shell_mechanic": "The tiered bronze plates slide apart along their oiled grooves and fan outward like wings",
+      "emerging_parts": "A long needle-thin bill and two high-jointed slender legs",
+      "signature_move": "its amber glass eyes light up with a soft glow, and its long brass beak pivots down once on its hinge and returns with a sharp metallic click",
+      "turkish": "common snipe: Su çulluğu (Uzun gagalı, sulak alanlarda yaşayan göçmen kuş) — katlanmış kıvrık parşömen, eskitilmiş bronz ve koyu ceviz ağacı"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
