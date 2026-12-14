@@ -64,5 +64,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-14T08:47:02+00:00",
+    "publish_at": "2026-12-15T23:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIJGmsfrP5NBeK9P9k5Rw-CWcGHZosXAAKrIgACHTYBUUTZPIJSI75sPQQ",
+    "file_unique_id": "AgADqyIAAh02AVE",
+    "file_size": 4189308,
+    "caption": "1",
+    "concept": {
+      "shape": "heavy cast iron bivalve husk",
+      "material": "dark cast iron with rust-buffed edges and exposed brass rivets",
+      "internal_detail": "burnished copper clockwork cams and micro-linkage steel teeth",
+      "button": "a small projecting brass stud fitted with a knurled rim",
+      "button_short": "the small projecting brass stud",
+      "creature": "red junglefowl",
+      "shell_mechanic": "The heavy cast iron bivalve husk splits evenly down the median ridge and the two matching halves swing wide outward",
+      "emerging_parts": "Two jointed steel legs and a hinged arched neck plate",
+      "signature_move": "its hinged copper crest plate tilts upward on its pivot and its double brass wattle plates swing side to side with a sharp click",
+      "turkish": "red junglefowl: Kirmizi orman tavugu (Asya kokenli, yabani renkli tufago) — agir dokum demir iki parcali kabuk, pasli dokumlu demir ve pircinli pirinc"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
