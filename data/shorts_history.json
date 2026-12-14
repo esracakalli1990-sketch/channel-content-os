@@ -1,6 +1,5 @@
 {
   "creatures": [
-    "emperor scorpion",
     "moth",
     "scorpion",
     "grasshopper",
@@ -299,7 +298,8 @@
     "broad-nosed caiman",
     "pacific seadevil",
     "red junglefowl",
-    "king eider"
+    "king eider",
+    "mourning gecko"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -523,6 +523,7 @@
     "cupped elliptical bivalve",
     "slender convex crescent",
     "heavy cast iron bivalve husk",
-    "faceted beryl-cut polyhedron"
+    "faceted beryl-cut polyhedron",
+    "tapered asymmetric cone"
   ]
 }
