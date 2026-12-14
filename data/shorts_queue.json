@@ -1,7 +1,7 @@
 [
   {
     "queued_at": "2026-12-12T10:58:00+00:00",
-    "publish_at": "2026-12-14T17:00:00+00:00",
+    "publish_at": "2026-12-14T17:20:32+00:00",
     "file_id": "BAACAgQAAxkBAAII_2sdKHayj4pPgDNIi4OubcbXc8uZAAIcIAACTrXwUL2JkGBP3NuJPQQ",
     "file_unique_id": "AgADHCAAAk618FA",
     "file_size": 3487489,
@@ -19,7 +19,9 @@
       "turkish": "common adder: Engerek (zehirli, surungen yilan) — duzgun yontulmus sabun tasi cakil, koyu benekli sabun tasi ve patinli bakir"
     },
     "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
+    "idea_version": "8509dc8ab17e",
+    "attempts": 1,
+    "first_publish_at": "2026-12-14T17:00:00+00:00"
   },
   {
     "queued_at": "2026-12-12T11:16:08+00:00",
