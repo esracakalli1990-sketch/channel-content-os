@@ -95,16 +95,16 @@
     "file_size": 3213604,
     "caption": "2",
     "concept": {
-      "shape": "ribbed hemispherical dome",
-      "material": "cast iron and weathered copper plating",
-      "internal_detail": "coiled copper hairsprings and heavy brass ratchets",
-      "button": "a flat circular button flush with the ribbed surface",
-      "button_short": "the flat circular button flush with the surface",
-      "creature": "common toad",
-      "shell_mechanic": "The heavy iron carapace splits evenly down its central ridge and the two curved halves drop outward",
-      "emerging_parts": "Four stout jointed legs and a wide flat head block",
-      "signature_move": "its polished ruby glass eyes flare with a dim red glow, and its front leg pivots forward on its hinge in a single clockwork step",
-      "turkish": "common toad: Adi kurbağa (Nemli yerlerde yaşayan, kısa bacaklı amfibiyen) — yivli yarım küre kubbe, dökme demir ve hava koşullarına dayanıklı bakır levha"
+      "shape": "faceted beryl-cut polyhedron",
+      "material": "blackened iron with thin silver edge bevels",
+      "internal_detail": "interlocking brass cogs and micro-wound copper hairsprings",
+      "button": "a tiny raised steel pyramid at the apex",
+      "button_short": "the tiny raised steel pyramid",
+      "creature": "king eider",
+      "shell_mechanic": "The faceted beryl-cut polyhedron splits along three diagonal planes and the angular plates fold outward like petals",
+      "emerging_parts": "Two jointed metallic legs and a sculpted metallic head casing",
+      "signature_move": "its hinged copper bill plates swing open wide on their central hinge and snap closed with a crisp click, and its silver eye rivets light up",
+      "turkish": "king eider: Kral pufluk (Kutup bolgesinde yasayan, gosterisli deniz ordegi) — cok yuzlu beril kesimli cokgen, karartilmis demir ve gumus pahli"
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
