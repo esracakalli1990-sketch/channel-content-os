@@ -139,16 +139,16 @@
     "file_size": 3617173,
     "caption": "",
     "concept": {
-      "shape": "slender convex crescent",
-      "material": "oxidized sterling silver and blackened steel wire",
-      "internal_detail": "fine coiled hairsprings and miniature brass escapement wheels",
-      "button": "a tiny flush steel plate near the pointed tip",
-      "button_short": "the tiny flush steel plate",
-      "creature": "pacific seadevil",
-      "shell_mechanic": "The curved silver crescent splits along its dorsal seam and slides apart",
-      "emerging_parts": "A single hinged spinal lure and two folding pectoral fins",
-      "signature_move": "its single hinged spinal lure swings forward and its micro bulb lights up with a steady amber glow",
-      "turkish": "pacific seadevil: Pasifik seytan baligi (Derin sularda yasayan, isikli yuzgecli balik) — ince disbukuk hilal, oksitlenmis gumus ve celik"
+      "shape": "slender crescent wedge",
+      "material": "antique brass and dark walnut wood",
+      "internal_detail": "delicate brass clockwork gears and miniature tension springs",
+      "button": "a low brass button at the inner curve",
+      "button_short": "the low brass button at the inner curve",
+      "creature": "rose-breasted grosbeak",
+      "shell_mechanic": "The crescent wedge splits along its top edge and folds outward like petals",
+      "emerging_parts": "Two folded wing plates, a hinged tail fan, and a short conical beak head",
+      "signature_move": "its hinged brass beak plates open and close with a crisp click and its tail fan twitches once",
+      "turkish": "rose-breasted grosbeak: Gulsirtli kirazkusu (Agaclarinda oten, tohum yiyen otucu kus) — ince hilal kama, antik pirinc ve koyu ceviz agaci"
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
