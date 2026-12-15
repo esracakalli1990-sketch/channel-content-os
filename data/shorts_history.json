@@ -1,6 +1,5 @@
 {
   "creatures": [
-    "moth",
     "scorpion",
     "grasshopper",
     "seahorse",
@@ -299,7 +298,8 @@
     "pacific seadevil",
     "red junglefowl",
     "king eider",
-    "mourning gecko"
+    "mourning gecko",
+    "crested porcupine"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -524,6 +524,7 @@
     "slender convex crescent",
     "heavy cast iron bivalve husk",
     "faceted beryl-cut polyhedron",
-    "tapered asymmetric cone"
+    "tapered asymmetric cone",
+    "arched ovate carapace"
   ]
 }
