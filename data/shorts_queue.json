@@ -174,5 +174,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-16T09:33:11+00:00",
+    "publish_at": "2026-12-20T17:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIJUmsiWmhoFYQInsYsSpHtlZvMEmnMAAKsIwACo48ZUXb3mVkjtb8tPQQ",
+    "file_unique_id": "AgADrCMAAqOPGVE",
+    "file_size": 3919213,
+    "caption": "crested porcupine",
+    "concept": {
+      "shape": "arched ovate carapace",
+      "material": "dark walnut and oxidized copper",
+      "internal_detail": "interlocking copper escapement wheels, miniature levers, and blackened steel torsion springs",
+      "button": "a small square copper push-key flush with the dorsal ridge",
+      "button_short": "the small square copper push-key on the dorsal ridge",
+      "creature": "crested porcupine",
+      "shell_mechanic": "The arched ovate carapace splits down its dorsal seam and hinges open slightly to both sides",
+      "emerging_parts": "Four jointed wooden legs, a blunt snout, and an array of slender copper quills",
+      "signature_move": "its copper quills rattle backward along their guide tracks, and its hinged head plate nods once toward the ground with a soft click",
+      "turkish": "crested porcupine: Tepeli oklu kirpi (gövdesi sert dikenlerle kaplı, gececil kemirgen memeli) — kemerli oval kabuk, koyu ceviz ağacı ve oksitlenmiş bakır"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
