@@ -120,7 +120,6 @@
     "leaf-cutter ant",
     "ruby-throated hummingbird",
     "four-cylinder radial steam engine",
-    "giant pacific octopus",
     "tawny frogmouth",
     "fire salamander",
     "coelacanth",
@@ -271,7 +270,6 @@
     "sandpiper",
     "nuthatch",
     "northern cardinal",
-    "marine iguana",
     "baleen whale",
     "african bullfrog",
     "common swift",
@@ -299,7 +297,9 @@
     "mourning gecko",
     "crested porcupine",
     "grey heron",
-    "red-eared slider"
+    "red-eared slider",
+    "marine iguana",
+    "giant Pacific octopus"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -473,7 +473,6 @@
     "faceted biconical spindle",
     "smooth carved nephrite pebble",
     "beveled hexagonal cartridge",
-    "crested rhomboid nodule",
     "corrugated curved pod",
     "smooth teardrop capsule",
     "faceted pentagonal pod",
@@ -524,7 +523,8 @@
     "faceted beryl-cut polyhedron",
     "tapered asymmetric cone",
     "arched ovate carapace",
-    "slender crescent wedge",
-    "cupped elliptical bivalve"
+    "cupped elliptical bivalve",
+    "crested rhomboid nodule",
+    "slender crescent wedge"
   ]
 }
