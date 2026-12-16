@@ -1,7 +1,5 @@
 {
   "creatures": [
-    "scorpion",
-    "grasshopper",
     "seahorse",
     "giant isopod",
     "acorn weevil",
@@ -299,7 +297,9 @@
     "red junglefowl",
     "king eider",
     "mourning gecko",
-    "crested porcupine"
+    "crested porcupine",
+    "grey heron",
+    "red-eared slider"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -515,16 +515,16 @@
     "tapered cylindrical canister",
     "creased folding scroll",
     "ribbed hemispherical dome",
-    "slender crescent wedge",
     "smooth carved soapstone pebble",
     "cupped circular bowl",
     "slender fusiform ingot",
     "chamfered barrel vault",
-    "cupped elliptical bivalve",
     "slender convex crescent",
     "heavy cast iron bivalve husk",
     "faceted beryl-cut polyhedron",
     "tapered asymmetric cone",
-    "arched ovate carapace"
+    "arched ovate carapace",
+    "slender crescent wedge",
+    "cupped elliptical bivalve"
   ]
 }
