@@ -180,7 +180,6 @@
     "gopher",
     "marine ray",
     "red kangaroo",
-    "great egret",
     "tarantula hawk wasp",
     "caterpillar",
     "platypus",
@@ -260,7 +259,6 @@
     "smooth dogfish",
     "common sole",
     "nautilus",
-    "manta ray",
     "broad club-tailed dinosaur",
     "masked lapwing",
     "tokay gecko",
@@ -299,7 +297,9 @@
     "grey heron",
     "red-eared slider",
     "marine iguana",
-    "giant Pacific octopus"
+    "giant Pacific octopus",
+    "great egret",
+    "manta ray"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -525,6 +525,8 @@
     "arched ovate carapace",
     "cupped elliptical bivalve",
     "crested rhomboid nodule",
-    "slender crescent wedge"
+    "slender crescent wedge",
+    "canted quadrilateral slab",
+    "curved asymmetrical crescent"
   ]
 }
