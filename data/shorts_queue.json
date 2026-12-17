@@ -1,27 +1,5 @@
 [
   {
-    "queued_at": "2026-12-14T20:37:53+00:00",
-    "publish_at": "2026-12-17T17:00:00+00:00",
-    "file_id": "BAACAgQAAxkBAAIJL2sgU1o8ftcf7wGZzXLqrUFlbLBQAALFIwACHTYBURA008jr56-hPQQ",
-    "file_unique_id": "AgADxSMAAh02AVE",
-    "file_size": 3812260,
-    "caption": "1",
-    "concept": {
-      "shape": "ribbed hemispherical dome",
-      "material": "cast iron and weathered copper plating",
-      "internal_detail": "coiled copper hairsprings and heavy brass ratchets",
-      "button": "a flat circular button flush with the ribbed surface",
-      "button_short": "the flat circular button flush with the surface",
-      "creature": "common toad",
-      "shell_mechanic": "The heavy iron carapace splits evenly down its central ridge and the two curved halves drop outward",
-      "emerging_parts": "Four stout jointed legs and a wide flat head block",
-      "signature_move": "its polished ruby glass eyes flare with a dim red glow, and its front leg pivots forward on its hinge in a single clockwork step",
-      "turkish": "common toad: Adi kurbağa (Nemli yerlerde yaşayan, kısa bacaklı amfibiyen) — yivli yarım küre kubbe, dökme demir ve hava koşullarına dayanıklı bakır levha"
-    },
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
-  },
-  {
     "queued_at": "2026-12-14T20:41:57+00:00",
     "publish_at": "2026-12-17T23:00:00+00:00",
     "file_id": "BAACAgQAAxkBAAIJMWsgVChKdG_o0_deazszbjKAU4XUAALJIwACHTYBUZaJGG1li7RwPQQ",
