@@ -1,27 +1,5 @@
 [
   {
-    "queued_at": "2026-12-14T20:41:57+00:00",
-    "publish_at": "2026-12-17T23:00:00+00:00",
-    "file_id": "BAACAgQAAxkBAAIJMWsgVChKdG_o0_deazszbjKAU4XUAALJIwACHTYBUZaJGG1li7RwPQQ",
-    "file_unique_id": "AgADySMAAh02AVE",
-    "file_size": 3617173,
-    "caption": "",
-    "concept": {
-      "shape": "slender crescent wedge",
-      "material": "antique brass and dark walnut wood",
-      "internal_detail": "delicate brass clockwork gears and miniature tension springs",
-      "button": "a low brass button at the inner curve",
-      "button_short": "the low brass button at the inner curve",
-      "creature": "rose-breasted grosbeak",
-      "shell_mechanic": "The crescent wedge splits along its top edge and folds outward like petals",
-      "emerging_parts": "Two folded wing plates, a hinged tail fan, and a short conical beak head",
-      "signature_move": "its hinged brass beak plates open and close with a crisp click and its tail fan twitches once",
-      "turkish": "rose-breasted grosbeak: Gulsirtli kirazkusu (Agaclarinda oten, tohum yiyen otucu kus) — ince hilal kama, antik pirinc ve koyu ceviz agaci"
-    },
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
-  },
-  {
     "queued_at": "2026-12-14T20:46:01+00:00",
     "publish_at": "2026-12-18T17:00:00+00:00",
     "file_id": "BAACAgQAAxkBAAIJM2sgVUjJTJB9oyKx7zm1eGWnZPSfAALQIwACHTYBUeQgDtHU32yvPQQ",
