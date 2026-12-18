@@ -1,6 +1,5 @@
 {
   "creatures": [
-    "seahorse",
     "giant isopod",
     "acorn weevil",
     "kingfisher",
@@ -123,7 +122,6 @@
     "tawny frogmouth",
     "fire salamander",
     "coelacanth",
-    "eurasian hoopoe",
     "marine turtle",
     "bighorn sheep",
     "jellyfish",
@@ -299,7 +297,9 @@
     "marine iguana",
     "giant Pacific octopus",
     "great egret",
-    "manta ray"
+    "manta ray",
+    "marine toad",
+    "eurasian hoopoe"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -512,14 +512,12 @@
     "fluted pearlescent brass cylinder",
     "cupped elliptical bivalve pod",
     "tapered cylindrical canister",
-    "creased folding scroll",
     "ribbed hemispherical dome",
     "smooth carved soapstone pebble",
     "cupped circular bowl",
     "slender fusiform ingot",
     "chamfered barrel vault",
     "slender convex crescent",
-    "heavy cast iron bivalve husk",
     "faceted beryl-cut polyhedron",
     "tapered asymmetric cone",
     "arched ovate carapace",
@@ -527,6 +525,8 @@
     "crested rhomboid nodule",
     "slender crescent wedge",
     "canted quadrilateral slab",
-    "curved asymmetrical crescent"
+    "curved asymmetrical crescent",
+    "heavy cast iron bivalve husk",
+    "creased folding scroll"
   ]
 }
