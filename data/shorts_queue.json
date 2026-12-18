@@ -1,27 +1,5 @@
 [
   {
-    "queued_at": "2026-12-16T09:25:02+00:00",
-    "publish_at": "2026-12-18T23:00:00+00:00",
-    "file_id": "BAACAgQAAxkBAAIJTGsiWJDVdoQCzjxsrkHRKxwIBE_DAAKkIwACo48ZURc-AwkURlddPQQ",
-    "file_unique_id": "AgADpCMAAqOPGVE",
-    "file_size": 3339008,
-    "caption": "1",
-    "concept": {
-      "shape": "slender crescent wedge",
-      "material": "dark patinated copper and forged iron",
-      "internal_detail": "intricate brass gears, tiny escapement wheels, and copper coiled hairsprings",
-      "button": "a small raised iron rivet near the pointed tip",
-      "button_short": "the small raised iron rivet near the pointed tip",
-      "creature": "grey heron",
-      "shell_mechanic": "The crescent wedge splits lengthwise along its iron spine and the two curved halves swing apart on hidden pin hinges",
-      "emerging_parts": "Long jointed wading legs, a folded slender neck, and a narrow hinged bill",
-      "signature_move": "its hinged bill plates swing open on their pivot and snap shut again with a crisp click, and its neck link pivots upward into an alert stance",
-      "turkish": "grey heron: Gri balikcil (Sulak alanlarda yasayan, uzun bacakli ve sivri gagali kus) — ince hilal kama, koyu patinali bakir ve dovme demir"
-    },
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
-  },
-  {
     "queued_at": "2026-12-16T09:27:04+00:00",
     "publish_at": "2026-12-19T17:00:00+00:00",
     "file_id": "BAACAgQAAxkBAAIJTmsiWTngPhGZgYiRcZ556RTiFCNjAAKnIwACo48ZURYGezOWrZ2MPQQ",
