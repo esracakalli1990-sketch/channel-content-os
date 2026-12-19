@@ -1,27 +1,5 @@
 [
   {
-    "queued_at": "2026-12-16T09:27:04+00:00",
-    "publish_at": "2026-12-19T17:00:00+00:00",
-    "file_id": "BAACAgQAAxkBAAIJTmsiWTngPhGZgYiRcZ556RTiFCNjAAKnIwACo48ZURYGezOWrZ2MPQQ",
-    "file_unique_id": "AgADpyMAAqOPGVE",
-    "file_size": 3315235,
-    "caption": "2",
-    "concept": {
-      "shape": "cupped elliptical bivalve",
-      "material": "oxidized silver and aged dark walnut",
-      "internal_detail": "polished steel levers, delicate counterweights, and miniature spiral springs",
-      "button": "a tiny circular steel stud set into the shell seam",
-      "button_short": "the tiny circular steel stud set into the shell seam",
-      "creature": "red-eared slider",
-      "shell_mechanic": "The upper and lower walnut plates hinge outward along their oxidized silver spine and separate to reveal the inner cavity",
-      "emerging_parts": "Four jointed stubby legs, a short retractable neck, and a rounded domed head",
-      "signature_move": "its jointed front leg lifts on its hinge and sets down again like a single clockwork step, and its rounded head plate pivots forward on its neck pin with a small click",
-      "turkish": "red-eared slider: Kirmizi yanaktanli su kaplumbagasi (Tatli sularda yasayan, kabuklu surungen) —uksel bivalv, oksitlenmis gumus ve eskitilmis koyu ceviz agaci"
-    },
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
-  },
-  {
     "queued_at": "2026-12-16T09:29:07+00:00",
     "publish_at": "2026-12-19T23:00:00+00:00",
     "file_id": "BAACAgQAAxkBAAIJUGsiWcMx80ed4Nq0RJ1jyLc3zm3HAAKoIwACo48ZUUCS-IdZ0fB7PQQ",
