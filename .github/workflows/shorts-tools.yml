@@ -33,6 +33,7 @@ name: Shorts — araçlar
 #   competitors   : aynı formatta yayın yapan kanalları bulur; son
 #                   videolarının izlenme, konu ve yorumlarını okur.
 #                   Salt okunur, ~900 kota birimi.
+#   ig-scan  : Instagram hesabı ve son Reels'lerin rakamları. Salt okunur.
 #   thumbnail-short-test: TEK bir Short'a API ile kapak koymayı dener
 #              (video_id girilir); kabul edilip edilmediğini yazar.
 #   audit    : her videonun ve her günün ham verisini JSON olarak loga
@@ -49,7 +50,7 @@ on:
         options: [resend, audience, channel, audit, thumbnail, thumbnail-preview,
                   backfill-dry, backfill-one, backfill-batch, backfill-all,
                   ypp-preflight, export-dataset, ig-check, market, competitors,
-                  thumbnail-short-test]
+                  thumbnail-short-test, ig-scan]
       video_id:
         description: "thumbnail-short-test için YouTube video kimliği"
         required: false
@@ -96,7 +97,9 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           GH_SECRET_TOKEN: ${{ secrets.GH_SECRET_TOKEN }}
         run: |
-          if [ "${{ inputs.job }}" = "thumbnail-short-test" ]; then
+          if [ "${{ inputs.job }}" = "ig-scan" ]; then
+            python scripts/ig_scan.py
+          elif [ "${{ inputs.job }}" = "thumbnail-short-test" ]; then
             python scripts/short_thumbnail_test.py "${{ inputs.video_id }}"
           elif [ "${{ inputs.job }}" = "competitors" ]; then
             python scripts/competitor_scan.py
