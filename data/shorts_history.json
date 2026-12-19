@@ -1,7 +1,5 @@
 {
   "creatures": [
-    "giant isopod",
-    "acorn weevil",
     "kingfisher",
     "starfish",
     "deep-sea anglerfish",
@@ -299,7 +297,9 @@
     "great egret",
     "manta ray",
     "marine toad",
-    "eurasian hoopoe"
+    "eurasian hoopoe",
+    "little blue penguin",
+    "red-billed curassow"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -345,7 +345,6 @@
     "canted triangular ingot",
     "stepped rectangular plinth",
     "beveled pentagonal tablet",
-    "flattened crescent wedge",
     "ribbed cylindrical spool",
     "smooth convex teardrop",
     "tapered delta ingot",
@@ -463,7 +462,6 @@
     "chamfered triangular prism",
     "smooth ellipsoid",
     "grooved copper cylinder",
-    "tapered ogival cone",
     "faceted decagonal cylinder",
     "chamfered rectangular block",
     "ridged triangular prism",
@@ -527,6 +525,8 @@
     "canted quadrilateral slab",
     "curved asymmetrical crescent",
     "heavy cast iron bivalve husk",
-    "creased folding scroll"
+    "creased folding scroll",
+    "tapered ogival cone",
+    "flattened crescent wedge"
   ]
 }
