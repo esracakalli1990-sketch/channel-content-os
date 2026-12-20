@@ -1,7 +1,7 @@
 [
   {
     "index": 1,
-    "batch": "2026-12-15T15:00:20.465728+00:00",
+    "batch": "2026-12-20T20:31:48.040725+00:00",
     "created_at": "2026-12-19T20:37:55.189359+00:00",
     "concept": {
       "shape": "chamfered barrel vault",
@@ -20,11 +20,12 @@
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e",
     "reopened": true,
-    "reopen_note": "Daha önce gelmişti, çekilmedi; sırası şimdi geldi."
+    "reopen_note": "Daha önce gelmişti, çekilmedi; sırası şimdi geldi.",
+    "reopened_sent": "2026-12-20T20:31:48.040725+00:00"
   },
   {
     "index": 2,
-    "batch": "2026-12-15T15:00:20.465728+00:00",
+    "batch": "2026-12-20T20:31:48.040725+00:00",
     "created_at": "2026-12-19T20:37:55.189359+00:00",
     "concept": {
       "shape": "cupped elliptical bivalve",
@@ -43,7 +44,8 @@
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e",
     "reopened": true,
-    "reopen_note": "Daha önce gelmişti, çekilmedi; sırası şimdi geldi."
+    "reopen_note": "Daha önce gelmişti, çekilmedi; sırası şimdi geldi.",
+    "reopened_sent": "2026-12-20T20:31:48.040725+00:00"
   },
   {
     "index": 1,
@@ -182,49 +184,5 @@
     "idea_version": "8509dc8ab17e",
     "reopened": true,
     "reopen_note": "Daha önce gelmişti, çekilmedi; sırası şimdi geldi."
-  },
-  {
-    "index": 1,
-    "batch": "2026-12-19T20:35:44.684456+00:00",
-    "created_at": "2026-12-19T20:35:44.684456+00:00",
-    "concept": {
-      "shape": "tapered ogival cone",
-      "material": "antique cast pewter with brushed brass trim",
-      "internal_detail": "tightly wound copper hairsprings and miniature brass escapement levers",
-      "button": "a raised brass ridged thumb-lever at the pointed tip",
-      "button_short": "the raised brass ridged thumb-lever",
-      "creature": "little blue penguin",
-      "shell_mechanic": "The pewter ogival cone divides down its vertical centre line and the halves swing apart like folding book covers",
-      "emerging_parts": "Two short rigid flipper blades, a narrow wedge-shaped beak plate, and two webbed foot plates",
-      "signature_move": "its two rigid flipper blades swing outward simultaneously on their brass shoulder hinges and return with a crisp click",
-      "turkish": "little blue penguin: Kucuk mavi penguen (Denizde yuzerken kanat kullanan kus) — konik ogiv kabuk, antik dokme kalay ve fircalanmis pirinc"
-    },
-    "text_to_image": "First-person perspective. The protagonist is holding a small mechanical toy in the open palm of one hand. Below the hand is a wooden table that fully covers the background. The toy is small enough to sit comfortably in the palm and is currently in its untransformed state. It is a compact, tapered ogival cone-shaped object made of antique cast pewter with brushed brass trim. The outer shell is completely closed and solid, with fine machined seam lines where the separate fitted panels meet, but no gears, springs or moving parts visible anywhere on its surface. The toy features a raised brass ridged thumb-lever at the pointed tip. Shot on a 50mm macro lens at f/2.8, soft diffused window light from the upper left, shallow depth of field. Natural colour, fine surface texture with faint fingerprints and micro-scratches on the metal.",
-    "image_to_video": "First-person perspective, filmed in one continuous long take, strictly no cuts or camera transitions allowed. The camera remains steady and does not move. The toy stays in the protagonist's open palm for the entire shot and is never set down. The protagonist's thumb presses the raised brass ridged thumb-lever briefly and withdraws; this takes under a second and nothing else happens before it. The transformation then begins immediately and fills almost the whole of the remaining shot, unhurried and fully readable from start to finish, never skipping ahead to the finished form. It runs in two stages that never overlap. Stage one: The pewter ogival cone divides down its vertical centre line and the halves swing apart like folding book covers, revealing tightly wound copper hairsprings and miniature brass escapement levers moving inside. Stage two: Two short rigid flipper blades, a narrow wedge-shaped beak plate, and two webbed foot plates extend and lock into place one after another, never all at once. Each emerging part appears exactly once and only at its natural anatomical position; nothing is duplicated. Every part carries weight: it accelerates, slows as it reaches its limit, overshoots very slightly and settles back with a small click. Panels slide against each other with visible friction and part along the seam lines already machined into the closed shell. Strictly no parts appear or disappear out of nowhere; every piece was folded inside, and the shell panels stay visible as part of the finished creature. The mechanism is simple and shown clearly rather than elaborate and rushed. After transformation, the final mechanical little blue penguin's size remains believable and perfectly consistent with what the original toy could realistically unfold into, with absolutely no magical volume expansion. Once fully assembled, the mechanical little blue penguin performs one short clockwork motion that imitates its species: its two rigid flipper blades swing outward simultaneously on their brass shoulder hinges and return with a crisp click. It remains an obviously mechanical toy made of metal, glass and gears at every moment; no skin, feathers, fur, flesh or any organic texture ever appears, and it never turns into a living animal. This motion is brief and takes only about the last two seconds; the transformation itself fills most of the shot. Only in the final second does the finished mechanical little blue penguin settle into a still pose in the same spot in the palm where the closed toy sat, the lighting unchanged from the first frame, and the shot holds completely steady with no further movement and nothing entering the frame, so the clip cuts back to its opening without a jolt when it loops. Audio: crisp mechanical clicks, servo whirs and ratcheting gears, ending with a soft metallic latch as the transformation completes. No music, no voice.",
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e",
-    "used_at": "2026-12-19T20:43:05+00:00"
-  },
-  {
-    "index": 2,
-    "batch": "2026-12-19T20:35:44.684456+00:00",
-    "created_at": "2026-12-19T20:35:44.684456+00:00",
-    "concept": {
-      "shape": "flattened crescent wedge",
-      "material": "weathered bronze with dark patina and polished steel edges",
-      "internal_detail": "concentric circular escapement wheels and fine phosphor-bronze pins",
-      "button": "a recessed brass pin-button positioned near the inner curve",
-      "button_short": "the recessed brass pin-button",
-      "creature": "red-billed curassow",
-      "shell_mechanic": "The bronze crescent wedge opens along its outer edge like a bivalve pod, separating into two curved shell halves",
-      "emerging_parts": "Two slender jointed legs, a narrow arched neck plate, and a high decorative crown crest",
-      "signature_move": "its high decorative crown crest tilts forward on its delicate hinge and snaps back into place",
-      "turkish": "red-billed curassow: Kirmizi gagali hokko (Agaclarda yasayan, tepeli buyuk kus) — yassi hilal kama, koyu patinali eskimis bronz ve cilali celik"
-    },
-    "text_to_image": "First-person perspective. The protagonist is holding a small mechanical toy in the open palm of one hand. Below the hand is a wooden table that fully covers the background. The toy is small enough to sit comfortably in the palm and is currently in its untransformed state. It is a compact, flattened crescent wedge-shaped object made of weathered bronze with dark patina and polished steel edges. The outer shell is completely closed and solid, with fine machined seam lines where the separate fitted panels meet, but no gears, springs or moving parts visible anywhere on its surface. The toy features a recessed brass pin-button positioned near the inner curve. Shot on a 50mm macro lens at f/2.8, soft diffused window light from the upper left, shallow depth of field. Natural colour, fine surface texture with faint fingerprints and micro-scratches on the metal.",
-    "image_to_video": "First-person perspective, filmed in one continuous long take, strictly no cuts or camera transitions allowed. The camera remains steady and does not move. The toy stays in the protagonist's open palm for the entire shot and is never set down. The protagonist's thumb presses the recessed brass pin-button briefly and withdraws; this takes under a second and nothing else happens before it. The transformation then begins immediately and fills almost the whole of the remaining shot, unhurried and fully readable from start to finish, never skipping ahead to the finished form. It runs in two stages that never overlap. Stage one: The bronze crescent wedge opens along its outer edge like a bivalve pod, separating into two curved shell halves, revealing concentric circular escapement wheels and fine phosphor-bronze pins moving inside. Stage two: Two slender jointed legs, a narrow arched neck plate, and a high decorative crown crest extend and lock into place one after another, never all at once. Each emerging part appears exactly once and only at its natural anatomical position; nothing is duplicated. Every part carries weight: it accelerates, slows as it reaches its limit, overshoots very slightly and settles back with a small click. Panels slide against each other with visible friction and part along the seam lines already machined into the closed shell. Strictly no parts appear or disappear out of nowhere; every piece was folded inside, and the shell panels stay visible as part of the finished creature. The mechanism is simple and shown clearly rather than elaborate and rushed. After transformation, the final mechanical red-billed curassow's size remains believable and perfectly consistent with what the original toy could realistically unfold into, with absolutely no magical volume expansion. Once fully assembled, the mechanical red-billed curassow performs one short clockwork motion that imitates its species: its high decorative crown crest tilts forward on its delicate hinge and snaps back into place. It remains an obviously mechanical toy made of metal, glass and gears at every moment; no skin, feathers, fur, flesh or any organic texture ever appears, and it never turns into a living animal. This motion is brief and takes only about the last two seconds; the transformation itself fills most of the shot. Only in the final second does the finished mechanical red-billed curassow settle into a still pose in the same spot in the palm where the closed toy sat, the lighting unchanged from the first frame, and the shot holds completely steady with no further movement and nothing entering the frame, so the clip cuts back to its opening without a jolt when it loops. Audio: crisp mechanical clicks, servo whirs and ratcheting gears, ending with a soft metallic latch as the transformation completes. No music, no voice.",
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e",
-    "used_at": "2026-12-19T20:47:08+00:00"
   }
 ]
