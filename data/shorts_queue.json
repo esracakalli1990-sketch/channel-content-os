@@ -1,27 +1,5 @@
 [
   {
-    "queued_at": "2026-12-19T20:43:05+00:00",
-    "publish_at": "2026-12-20T23:00:00+00:00",
-    "file_id": "BAACAgQAAxkBAAIJd2sm7EDWSNFScW5sT6YeleEL2y8RAALBHwACDPY5US8TnFroJA0EPQQ",
-    "file_unique_id": "AgADwR8AAgz2OVE",
-    "file_size": 4095604,
-    "caption": "1",
-    "concept": {
-      "shape": "tapered ogival cone",
-      "material": "antique cast pewter with brushed brass trim",
-      "internal_detail": "tightly wound copper hairsprings and miniature brass escapement levers",
-      "button": "a raised brass ridged thumb-lever at the pointed tip",
-      "button_short": "the raised brass ridged thumb-lever",
-      "creature": "little blue penguin",
-      "shell_mechanic": "The pewter ogival cone divides down its vertical centre line and the halves swing apart like folding book covers",
-      "emerging_parts": "Two short rigid flipper blades, a narrow wedge-shaped beak plate, and two webbed foot plates",
-      "signature_move": "its two rigid flipper blades swing outward simultaneously on their brass shoulder hinges and return with a crisp click",
-      "turkish": "little blue penguin: Kucuk mavi penguen (Denizde yuzerken kanat kullanan kus) — konik ogiv kabuk, antik dokme kalay ve fircalanmis pirinc"
-    },
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
-  },
-  {
     "queued_at": "2026-12-19T20:47:08+00:00",
     "publish_at": "2026-12-21T17:00:00+00:00",
     "file_id": "BAACAgQAAxkBAAIJeWsm7PRgcH9gihvIcfmJhePPctkKAALCHwACDPY5Ubb0WYSGSzYfPQQ",
