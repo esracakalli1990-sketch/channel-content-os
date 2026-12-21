@@ -1,27 +1,5 @@
 [
   {
-    "queued_at": "2026-12-21T17:38:50+00:00",
-    "publish_at": "2026-12-21T23:00:00+00:00",
-    "file_id": "BAACAgQAAxkBAAIJjGspY9FKKU7DTrbj8EqA1n2dbdJlAAIBIAACkYBQUSv_owY-zh26PQQ",
-    "file_unique_id": "AgADASAAApGAUFE",
-    "file_size": 3662118,
-    "caption": "1",
-    "concept": {
-      "shape": "chamfered barrel vault",
-      "material": "dark walnut wood with aged bronze corner brackets",
-      "internal_detail": "bronze rack-and-pinion slides and miniature steel leaf springs",
-      "button": "a knurled bronze slide button recessed along the lateral base",
-      "button_short": "the knurled bronze slide button along the base",
-      "creature": "common wombat",
-      "shell_mechanic": "The arched wooden vault rises on twin scissor hinges to become a broad rounded back plate",
-      "emerging_parts": "Four thick clawed bronze paws and a blunt snout plate",
-      "signature_move": "its blunt head plate dips down on a brass hinge and its front paws slide forward half an inch in a short digging motion",
-      "turkish": "common wombat: Bayagi vombat (Avustralya'da yasayan, guclu kazan, kisa bacakli tombul memeli) — pahli tonoz blok, koyu ceviz agaci ve eskitilmis bronz"
-    },
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
-  },
-  {
     "queued_at": "2026-12-21T17:40:53+00:00",
     "publish_at": "2026-12-22T17:00:00+00:00",
     "file_id": "BAACAgQAAxkBAAIJjmspZDfhwA5RTLZcBYLYSYq9-OR6AAIDIAACkYBQUSe2Y5KdtWitPQQ",
