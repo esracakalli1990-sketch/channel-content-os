@@ -1,27 +1,5 @@
 [
   {
-    "queued_at": "2026-12-22T18:17:35+00:00",
-    "publish_at": "2026-12-22T23:00:00+00:00",
-    "file_id": "BAACAgQAAxkBAAIJnmsqvo85wS-BucI_OZGMFJD7CLlPAAJ_JAACkYBYUWJUwbjsA_vhPQQ",
-    "file_unique_id": "AgADfyQAApGAWFE",
-    "file_size": 3370084,
-    "caption": "1",
-    "concept": {
-      "shape": "crested rhomboid nodule",
-      "material": "dark blackened steel with copper wire inlay",
-      "internal_detail": "intricate brass differential gears and miniature coiled hairsprings",
-      "button": "a small raised steel stud at the edge of the carapace",
-      "button_short": "the raised steel stud at the edge",
-      "creature": "marine iguana",
-      "shell_mechanic": "The rhomboid steel nodule splits down its ridged dorsal seam and the two heavy armored plates swing outward on internal hinges",
-      "emerging_parts": "Four jointed stubby legs and a low-slung flat-topped head",
-      "signature_move": "its tiny copper eyes flash with a dull amber light, and its broad steel jaw plates slide forward on their internal pins and click shut",
-      "turkish": "marine iguana: Deniz iguanasi (Galapagos adalarinda yasayan, koyu renkli, otobur surungen) — crestli eskenar dortgen yumru, karartilmis celik ve bakir tel kakma"
-    },
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
-  },
-  {
     "queued_at": "2026-12-22T18:19:37+00:00",
     "publish_at": "2026-12-23T17:00:00+00:00",
     "file_id": "BAACAgQAAxkBAAIJoGsqvspqJbCo5wdM383JQ3mRiuVVAAKAJAACkYBYUd-Ha_IMbMp0PQQ",
