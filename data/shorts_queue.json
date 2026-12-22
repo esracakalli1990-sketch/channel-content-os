@@ -20,5 +20,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-22T18:19:37+00:00",
+    "publish_at": "2026-12-23T17:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIJoGsqvspqJbCo5wdM383JQ3mRiuVVAAKAJAACkYBYUd-Ha_IMbMp0PQQ",
+    "file_unique_id": "AgADgCQAApGAWFE",
+    "file_size": 3862537,
+    "caption": "2",
+    "concept": {
+      "shape": "slender crescent wedge",
+      "material": "old forged iron and weathered bronze plating",
+      "internal_detail": "interlocking brass cams and a tiny spring-loaded balance wheel",
+      "button": "a flat iron paddle set into the base of the wedge",
+      "button_short": "the flat iron paddle at the base",
+      "creature": "giant Pacific octopus",
+      "shell_mechanic": "The crescent iron wedge opens its central belly plate and folds back its curved side segments like a blooming flower",
+      "emerging_parts": "Eight flexible segmented tentacles and a central bulbous mantle",
+      "signature_move": "its eight jointed metal tentacles ripple outward in sequence along their pivot hinges and curl inward again with a metallic snap",
+      "turkish": "giant Pacific octopus: Dev Pasifik ahtapotu (Okyanusun derinliklerinde yasayan, sekiz kollu yumusakca) — ince hilal kama, eski dovme demir ve hava kosullarina dayanikli bronz kaplama"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
