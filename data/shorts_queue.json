@@ -1,27 +1,5 @@
 [
   {
-    "queued_at": "2026-12-23T04:07:05+00:00",
-    "publish_at": "2026-12-23T23:00:00+00:00",
-    "file_id": "BAACAgQAAxkBAAIJqWsrSNlB_qQwGQyHuY6Jy8pYH9NeAAJWIwACIHlhUUvltzFj-n3aPQQ",
-    "file_unique_id": "AgADViMAAiB5YVE",
-    "file_size": 3194556,
-    "caption": "1",
-    "concept": {
-      "shape": "canted quadrilateral slab",
-      "material": "oxidized copper and blackened iron",
-      "internal_detail": "tightly wound brass mainsprings and intersecting steel escapement wheels",
-      "button": "a small raised copper stud near the corner",
-      "button_short": "the small raised copper stud near the corner",
-      "creature": "great egret",
-      "shell_mechanic": "The canted quadrilateral slab separates diagonally along its rusted metal seams and the two heavy plates fold back like wings",
-      "emerging_parts": "Long thin jointed metal legs, a slender articulated neck, and a narrow hinged beak",
-      "signature_move": "its slender brass neck pivots smoothly to the side on its base pin and its dual beak plates swing open and click shut",
-      "turkish": "great egret: Buyuk akcibircin (uzun bacakli, zarif bir su kusudur) — egik dortgen levha, oksitlenmis bakir ve karartilmis demir"
-    },
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
-  },
-  {
     "queued_at": "2026-12-23T04:09:08+00:00",
     "publish_at": "2026-12-24T17:00:00+00:00",
     "file_id": "BAACAgQAAxkBAAIJq2srSWI3z0F8FFJjuTcGvkuBQ1CJAAJXIwACIHlhUcfye8hm1U5nPQQ",
