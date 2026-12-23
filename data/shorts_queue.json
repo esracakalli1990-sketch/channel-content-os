@@ -42,5 +42,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-23T20:54:32+00:00",
+    "publish_at": "2026-12-24T23:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIJtWssNQXnrA5pWmcYidq6exOB7q9uAAI6HwACIHlpUT7dKz-UMb6jPQQ",
+    "file_unique_id": "AgADOh8AAiB5aVE",
+    "file_size": 2590206,
+    "caption": "1",
+    "concept": {
+      "shape": "heavy cast iron bivalve husk",
+      "material": "dark patinated cast iron and polished brass rivets",
+      "internal_detail": "tightly packed brass leaf springs and interlocking greased bronze cogs",
+      "button": "a small raised steel stud at the hinge line",
+      "button_short": "the small raised steel stud",
+      "creature": "marine toad",
+      "shell_mechanic": "The heavy iron husk splits cleanly along its dorsal ridge and folds downward on dual brass hinges",
+      "emerging_parts": "Four stout jointed legs and a wide hinged jaw plate",
+      "signature_move": "its brass jaw plates swing open on their pivot and snap shut with a crisp metallic click",
+      "turkish": "marine toad: Deniz kurbaagasi (Kuru ve sulak alanlarda yasayan, genis kafali amfibi) — agir dokum demir iki parcali kabuk, koyu patinali dokum demir ve cilali pirinc percinler"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
