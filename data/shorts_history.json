@@ -1,7 +1,5 @@
 {
   "creatures": [
-    "kingfisher",
-    "starfish",
     "deep-sea anglerfish",
     "leaf-tailed gecko",
     "stag beetle",
@@ -299,7 +297,9 @@
     "marine toad",
     "eurasian hoopoe",
     "little blue penguin",
-    "red-billed curassow"
+    "red-billed curassow",
+    "fruit dove",
+    "common seadog"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -497,7 +497,6 @@
     "hollow teardrop cylinder",
     "smooth heavy walnut pod",
     "facetted biconical nugget",
-    "tapered asymmetric bulb",
     "smooth concave pod",
     "ribbed toroidal ring",
     "blunt ovate dome",
@@ -519,7 +518,6 @@
     "faceted beryl-cut polyhedron",
     "tapered asymmetric cone",
     "arched ovate carapace",
-    "cupped elliptical bivalve",
     "crested rhomboid nodule",
     "slender crescent wedge",
     "canted quadrilateral slab",
@@ -527,6 +525,8 @@
     "heavy cast iron bivalve husk",
     "creased folding scroll",
     "tapered ogival cone",
-    "flattened crescent wedge"
+    "flattened crescent wedge",
+    "tapered asymmetric bulb",
+    "cupped elliptical bivalve"
   ]
 }
