@@ -1,6 +1,5 @@
 {
   "creatures": [
-    "deep-sea anglerfish",
     "leaf-tailed gecko",
     "stag beetle",
     "firefly",
@@ -299,7 +298,8 @@
     "little blue penguin",
     "red-billed curassow",
     "fruit dove",
-    "common seadog"
+    "common seadog",
+    "mute swan"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -527,6 +527,7 @@
     "tapered ogival cone",
     "flattened crescent wedge",
     "tapered asymmetric bulb",
-    "cupped elliptical bivalve"
+    "cupped elliptical bivalve",
+    "slender winged crescent"
   ]
 }
