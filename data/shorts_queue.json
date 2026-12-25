@@ -1,27 +1,5 @@
 [
   {
-    "queued_at": "2026-12-25T04:04:00+00:00",
-    "publish_at": "2026-12-25T23:00:00+00:00",
-    "file_id": "BAACAgQAAxkBAAIJw2st6tt_0T5CIwTT-nrf47tLB9THAAIeJAACSilwUaaZDtpRwzvaPQQ",
-    "file_unique_id": "AgADHiQAAkopcFE",
-    "file_size": 2400392,
-    "caption": "1",
-    "concept": {
-      "shape": "tapered asymmetric bulb",
-      "material": "aged bronze and dark patinated copper",
-      "internal_detail": "clockwork gears and micro copper springs",
-      "button": "a small raised copper stud on the side",
-      "button_short": "the small raised copper stud",
-      "creature": "fruit dove",
-      "shell_mechanic": "The bulbous shell splits cleanly down its median and swings outward",
-      "emerging_parts": "Two folded metal wings and a slender neck pivot",
-      "signature_move": "its polished brass head pivots sharply on its neck pin and its copper wings flex once outward and snap shut with a crisp click",
-      "turkish": "fruit dove: Meyve guvercini (Agaclarda yasayan, renkli tuylu kus) — daralan asimetrik ampul bicimi, eskitilmis bronz ve koyu patinali bakir"
-    },
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
-  },
-  {
     "queued_at": "2026-12-25T04:06:02+00:00",
     "publish_at": "2026-12-26T17:00:00+00:00",
     "file_id": "BAACAgQAAxkBAAIJxWst62asSH3O79hmEWAPxWsDmtZ2AAIgJAACSilwUdcuL7vAcNiHPQQ",
