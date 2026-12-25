@@ -1,27 +1,5 @@
 [
   {
-    "queued_at": "2026-12-23T20:56:34+00:00",
-    "publish_at": "2026-12-25T17:00:00+00:00",
-    "file_id": "BAACAgQAAxkBAAIJt2ssNUd2UB5KQ2z_J35qcTAHV3PYAAI7HwACIHlpUcEIN3gZU98PPQQ",
-    "file_unique_id": "AgADOx8AAiB5aVE",
-    "file_size": 2589908,
-    "caption": "2",
-    "concept": {
-      "shape": "creased folding scroll",
-      "material": "blackened steel plates and burnished copper wire",
-      "internal_detail": "fine coiled steel hairsprings and miniature brass linkages",
-      "button": "a flat copper paddle set into the scroll end",
-      "button_short": "the flat copper paddle",
-      "creature": "eurasian hoopoe",
-      "shell_mechanic": "The steel scroll unrolls along its scored crease lines and fans outward into a rigid crest structure",
-      "emerging_parts": "Two slender folding wings and a long hinged beak probe",
-      "signature_move": "its hinged copper beak probe dips downward once on its neck pivot and lights up with a warm amber glow",
-      "turkish": "eurasian hoopoe: Ibibik (Tepesinde uzun tuy benzeri cikintisi olan gocmen kus) — katlanmis bukuk rulo, karartilmis celik levhalar ve parlak bakir tel"
-    },
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
-  },
-  {
     "queued_at": "2026-12-25T04:04:00+00:00",
     "publish_at": "2026-12-25T23:00:00+00:00",
     "file_id": "BAACAgQAAxkBAAIJw2st6tt_0T5CIwTT-nrf47tLB9THAAIeJAACSilwUaaZDtpRwzvaPQQ",
