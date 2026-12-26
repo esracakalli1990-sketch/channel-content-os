@@ -1,6 +1,5 @@
 {
   "creatures": [
-    "leaf-tailed gecko",
     "stag beetle",
     "firefly",
     "woodlouse",
@@ -299,7 +298,8 @@
     "red-billed curassow",
     "fruit dove",
     "common seadog",
-    "mute swan"
+    "mute swan",
+    "black-browed albatross"
   ],
   "shapes": [
     "smooth almond wedge",
