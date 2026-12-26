@@ -1,7 +1,5 @@
 {
   "creatures": [
-    "stag beetle",
-    "firefly",
     "woodlouse",
     "paper wasp",
     "ladybug",
@@ -299,7 +297,9 @@
     "fruit dove",
     "common seadog",
     "mute swan",
-    "black-browed albatross"
+    "black-browed albatross",
+    "bengal tiger",
+    "mountain gorilla"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -528,6 +528,8 @@
     "flattened crescent wedge",
     "tapered asymmetric bulb",
     "cupped elliptical bivalve",
-    "slender winged crescent"
+    "slender winged crescent",
+    "bent crescent block",
+    "heavy ribbed walnut nodule"
   ]
 }
