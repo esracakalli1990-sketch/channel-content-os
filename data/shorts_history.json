@@ -1,6 +1,5 @@
 {
   "creatures": [
-    "woodlouse",
     "paper wasp",
     "ladybug",
     "box turtle",
@@ -219,7 +218,6 @@
     "red-tailed hawk",
     "common wallcreeper",
     "red-legged seriema",
-    "eurasian jay",
     "hoatzin",
     "smooth newt",
     "flounder",
@@ -298,6 +296,8 @@
     "common seadog",
     "mute swan",
     "black-browed albatross",
+    "nile monitor",
+    "eurasian jay",
     "bengal tiger",
     "mountain gorilla"
   ],
@@ -507,7 +507,6 @@
     "ribbed drop pod",
     "canted pentagonal pod",
     "fluted pearlescent brass cylinder",
-    "cupped elliptical bivalve pod",
     "tapered cylindrical canister",
     "ribbed hemispherical dome",
     "smooth carved soapstone pebble",
@@ -524,11 +523,12 @@
     "curved asymmetrical crescent",
     "heavy cast iron bivalve husk",
     "creased folding scroll",
-    "tapered ogival cone",
     "flattened crescent wedge",
     "tapered asymmetric bulb",
     "cupped elliptical bivalve",
     "slender winged crescent",
+    "cupped elliptical bivalve pod",
+    "tapered ogival cone",
     "bent crescent block",
     "heavy ribbed walnut nodule"
   ]
