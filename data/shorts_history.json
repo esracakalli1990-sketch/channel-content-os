@@ -285,7 +285,6 @@
     "common adder",
     "red panda",
     "great cormorant",
-    "common wombat",
     "broad-nosed caiman",
     "pacific seadevil",
     "red junglefowl",
@@ -324,7 +323,9 @@
     "greylag goose",
     "common chaffinch",
     "axolotl",
-    "alligator gar"
+    "alligator gar",
+    "smooth hammerhead shark",
+    "common wombat"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -503,7 +504,6 @@
     "slender teardrop housing",
     "grooved elliptical dome",
     "cupped bivalve disc",
-    "slender asymmetrical crescent",
     "ribbed walnut ellipsoid",
     "tapered oval casing",
     "creased folding fan",
@@ -566,6 +566,8 @@
     "creased polygonal shield",
     "slender winged pod",
     "canted triangular prism",
-    "smooth convex lozenge"
+    "smooth convex lozenge",
+    "slender asymmetrical crescent",
+    "heavy ribbed bronze cask"
   ]
 }
