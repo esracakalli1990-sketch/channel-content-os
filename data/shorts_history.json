@@ -96,7 +96,6 @@
     "sugar glider",
     "axolotl",
     "basking shark",
-    "sea otter",
     "atlantic puffin",
     "twin-propeller survey drone",
     "bison",
@@ -266,7 +265,6 @@
     "mountain tapir",
     "axle-blenny",
     "red fox",
-    "bottlenose dolphin",
     "greater flamingo",
     "common wallaroo",
     "common snipe",
@@ -302,7 +300,14 @@
     "mountain gorilla",
     "aardwolf",
     "wolverine",
-    "greater kudu"
+    "greater kudu",
+    "moray eel",
+    "sea otter",
+    "loggerhead",
+    "chamois",
+    "bottlenose dolphin",
+    "spotted eagle ray",
+    "common raven"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -535,6 +540,13 @@
     "heavy ribbed walnut nodule",
     "tapered rectangular block",
     "smooth heavy walnut pod",
-    "twisted conical horn"
+    "twisted conical horn",
+    "twisted toroidal ring",
+    "hollow pearlescent bronze bulb",
+    "heavy ribbed copper cask",
+    "curved bronze horn segment",
+    "smooth black iron pod",
+    "flat bronze oval disc",
+    "domed walnut wood pod"
   ]
 }
