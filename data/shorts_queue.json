@@ -152,5 +152,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-27T16:54:50+00:00",
+    "publish_at": "2026-12-30T23:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIKC2sxQoKJ9hkNwZkcDbwHLkeWPQWtAALDJQACgOyIUSZvpgxOmkI7PQQ",
+    "file_unique_id": "AgADwyUAAoDsiFE",
+    "file_size": 2513242,
+    "caption": "wolverine",
+    "concept": {
+      "shape": "smooth heavy walnut pod",
+      "material": "oiled walnut and patinated brass",
+      "internal_detail": "brass levers and micro steel coil springs",
+      "button": "a small brass push-pin on the rounded flank",
+      "button_short": "the small brass push-pin on the rounded flank",
+      "creature": "wolverine",
+      "shell_mechanic": "The solid walnut pod splits along two diagonal score lines and the side sections drop downward on hinged arms",
+      "emerging_parts": "Four sturdy jointed legs and a low-profile snout assembly",
+      "signature_move": "its front metal leg struts step forward once on their hinge pins and its jaw plate snaps shut with a crisp click",
+      "turkish": "wolverine: Kutup porsugu (Kuzey ormanlarinda yasayan, guclu ve dayanikli memeli) — puruzsuz agir ceviz koza, yaglanmis ceviz ve patinasi alinmis pirinc"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
