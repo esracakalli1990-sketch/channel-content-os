@@ -196,5 +196,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-27T16:58:55+00:00",
+    "publish_at": "2026-12-31T23:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIKD2sxQ44672Kx6A86lAjcsIxj4aRqAALHJQACgOyIUQv0rvaR3NPGPQQ",
+    "file_unique_id": "AgADxyUAAoDsiFE",
+    "file_size": 2533185,
+    "caption": "moray eel",
+    "concept": {
+      "shape": "twisted toroidal ring",
+      "material": "dark blackened steel with copper wire wrap",
+      "internal_detail": "tightly wound copper coil springs and brass escapement wheels",
+      "button": "a small projecting steel pin",
+      "button_short": "the small projecting steel pin",
+      "creature": "moray eel",
+      "shell_mechanic": "The steel toroidal ring uncoils into three interlinked segments along its helical grooves",
+      "emerging_parts": "A long segmented spine and a flat hinged jaw",
+      "signature_move": "its hinged steel jaw swings open wide on its pivot and snaps shut with a sharp metallic click",
+      "turkish": "moray eel: Moris baligi (Uzun vucutlu, yirtici deniz baligi) — burkulmus halka seklinde, siyahlastirilmis celik ve bakir tel"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
