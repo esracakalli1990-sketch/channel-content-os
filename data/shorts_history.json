@@ -299,7 +299,8 @@
     "nile monitor",
     "eurasian jay",
     "bengal tiger",
-    "mountain gorilla"
+    "mountain gorilla",
+    "aardwolf"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -530,6 +531,7 @@
     "cupped elliptical bivalve pod",
     "tapered ogival cone",
     "bent crescent block",
-    "heavy ribbed walnut nodule"
+    "heavy ribbed walnut nodule",
+    "tapered rectangular block"
   ]
 }
