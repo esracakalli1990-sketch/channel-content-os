@@ -321,7 +321,9 @@
     "bottlenose dolphin",
     "spotted eagle ray",
     "common raven",
-    "wood duck"
+    "wood duck",
+    "greylag goose",
+    "common chaffinch"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -429,7 +431,6 @@
     "humped ovate mound",
     "broad spatulate slab",
     "stepped octagonal prism",
-    "creased polygonal shield",
     "faceted decagonal prism",
     "curved tubular pod",
     "fluted parabolic trough",
@@ -523,7 +524,6 @@
     "blunt ovate dome",
     "beveled lancet wedge",
     "smooth asymmetrical crescent",
-    "slender winged pod",
     "flattened ovoid pod",
     "ribbed drop pod",
     "canted pentagonal pod",
@@ -562,6 +562,8 @@
     "smooth black iron pod",
     "flat bronze oval disc",
     "domed walnut wood pod",
-    "creased hexagonal tile"
+    "creased hexagonal tile",
+    "creased polygonal shield",
+    "slender winged pod"
   ]
 }
