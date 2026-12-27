@@ -174,5 +174,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-27T16:56:52+00:00",
+    "publish_at": "2026-12-31T17:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIKDWsxQvObixfhHkHGWLc9hcsF1MTyAALEJQACgOyIUdy85JgtOfKqPQQ",
+    "file_unique_id": "AgADxCUAAoDsiFE",
+    "file_size": 2543341,
+    "caption": "greater kudu",
+    "concept": {
+      "shape": "twisted conical horn",
+      "material": "dark oxidized copper with silver wire inlay",
+      "internal_detail": "tightly coiled mainspring and stepped brass gears",
+      "button": "a small silver stud near the base of the horn",
+      "button_short": "the small silver stud near the base",
+      "creature": "greater kudu",
+      "shell_mechanic": "The spiraled copper horn unwraps along its silver seams and the outer coils slide outward like overlapping plates",
+      "emerging_parts": "Two slender jointed forelegs and a hinged elongated snout",
+      "signature_move": "its jointed ears pivot backward on their hinge pins and its head plate nods once with a sharp click",
+      "turkish": "greater kudu: Buyuk kudu (Afrika'da yasayan, uzun spiral boynuzlu otobur memeli) — kivrilmis konik boynuz, koyu oksitlenmis bakir ve gumus tel kakma"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
