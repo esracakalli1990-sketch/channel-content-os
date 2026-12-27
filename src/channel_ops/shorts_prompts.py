@@ -45,9 +45,9 @@ HISTORY_FILE = "data/shorts_history.json"
 # How many creature names to keep so the model cannot suggest one again. This
 # was 40 while 42 videos had gone out, so the pangolin and the hummingbird
 # aged out of memory and came back. At three videos a day this window is about
-# three months; the names cost a few kilobytes of prompt, which is far cheaper
+# three months (1000 since 27 December, when 325 videos had outrun 300); the names cost a few kilobytes of prompt, which is far cheaper
 # than a viewer recognising a repeat.
-RECENT_MEMORY = 300
+RECENT_MEMORY = 1000
 
 # Exact names are not enough on their own: "stag beetle" in the list never
 # stopped "jewel beetle", and five of the first forty-two videos were beetles.

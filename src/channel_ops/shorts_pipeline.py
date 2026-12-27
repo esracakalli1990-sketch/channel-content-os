@@ -518,6 +518,33 @@ def resend_pending(root: Path | None = None) -> list[PromptPair]:
 # Inbox job
 # -----------------------------------------------------------------------
 
+# Week mode: the operator films a whole week of clips at once and does not
+# want the nightly ideas piling up in the chat meanwhile -- a new batch would
+# also take over the "1, 2" numbering while the week's clips are still being
+# sent. data/ideas_pause.json holds {"until": "YYYY-MM-DD"}. Only automatic
+# runs are held back, and only while the queue still holds more than
+# IDEAS_PAUSE_MIN_QUEUE clips, so the ideas come back two days before it
+# would run dry even if the date was set too late.
+IDEAS_PAUSE_FILE = "data/ideas_pause.json"
+IDEAS_PAUSE_MIN_QUEUE = 4
+
+
+def ideas_paused(root: Path | None = None, now: datetime | None = None) -> str:
+    """Why automatic ideas are on hold right now, or "" when they are not."""
+    try:
+        pause = json.loads(_data_path(IDEAS_PAUSE_FILE, root).read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        return ""
+    until = str(pause.get("until", ""))
+    today = (now or datetime.now(UTC)).date().isoformat()
+    if not until or today >= until:
+        return ""
+    queued = len(_read_json(_data_path(QUEUE_FILE, root), []))
+    if queued <= IDEAS_PAUSE_MIN_QUEUE:
+        return ""
+    return f"haftalık mod: {until} tarihine kadar, kuyrukta {queued} klip var"
+
+
 def _is_fresh(entry: dict) -> bool:
     stamp = entry.get("created_at", "")
     try:

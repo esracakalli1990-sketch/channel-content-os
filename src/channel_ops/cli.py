@@ -271,7 +271,12 @@ def main() -> None:
         print(f"Saved {args.stage} ({mode}) draft -> {destination.name}")
 
     elif args.command == "shorts-prompts":
-        from .shorts_pipeline import send_daily_prompts
+        from .shorts_pipeline import ideas_paused, send_daily_prompts
+        # Automatic runs pass a skip window; a manual run (0) always sends.
+        paused = ideas_paused(root) if args.skip_if_recent else ""
+        if paused:
+            print(f"Gece fikirleri beklemede ({paused}).")
+            return
         pairs = send_daily_prompts(
             _shorts_provider(),
             count=args.count,

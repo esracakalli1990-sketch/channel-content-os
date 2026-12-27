@@ -2259,3 +2259,27 @@ class InstagramBackfillTests(unittest.TestCase):
         self.assertEqual(_due(datetime(2026, 12, 11, 11, tzinfo=UTC), False), "")
         self.assertTrue(_due(datetime(2026, 12, 11, 16, tzinfo=UTC), False))
         self.assertEqual(_due(datetime(2026, 12, 10, 16, tzinfo=UTC), True), "")
+
+
+class IdeasPauseTests(unittest.TestCase):
+    def test_pause_holds_until_date_while_queue_is_full(self):
+        import json, tempfile
+        from datetime import UTC, datetime
+        from pathlib import Path
+        from channel_ops.shorts_pipeline import ideas_paused
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp); (root / "data").mkdir()
+            (root / "data/ideas_pause.json").write_text(json.dumps({"until": "2027-01-03"}))
+            (root / "data/shorts_queue.json").write_text(json.dumps([{}] * 10))
+            day = datetime(2026, 12, 29, tzinfo=UTC)
+            self.assertTrue(ideas_paused(root, day))
+            self.assertEqual(ideas_paused(root, datetime(2027, 1, 3, tzinfo=UTC)), "")
+            (root / "data/shorts_queue.json").write_text(json.dumps([{}] * 4))
+            self.assertEqual(ideas_paused(root, day), "")
+
+    def test_no_file_means_no_pause(self):
+        import tempfile
+        from pathlib import Path
+        from channel_ops.shorts_pipeline import ideas_paused
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertEqual(ideas_paused(Path(tmp)), "")

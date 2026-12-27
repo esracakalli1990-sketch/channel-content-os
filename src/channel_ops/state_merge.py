@@ -85,7 +85,7 @@ def _union(first: list, second: list) -> list:
 
 # shorts_prompts.RECENT_MEMORY. Repeated, not imported: this file runs as a
 # plain script without the package on its path. A test keeps the two equal.
-HISTORY_LIMIT = 300
+HISTORY_LIMIT = 1000
 
 
 def merge_history(base: dict, ours: dict, theirs: dict) -> dict:
