@@ -323,7 +323,8 @@
     "wood duck",
     "greylag goose",
     "common chaffinch",
-    "axolotl"
+    "axolotl",
+    "alligator gar"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -509,7 +510,6 @@
     "beveled ovate monocoque",
     "ribbed boat hull",
     "cupped elliptical pod",
-    "smooth convex lozenge",
     "keeled rhombic bar",
     "canted trapezoidal slab",
     "fluted teardrop pod",
@@ -565,6 +565,7 @@
     "creased hexagonal tile",
     "creased polygonal shield",
     "slender winged pod",
-    "canted triangular prism"
+    "canted triangular prism",
+    "smooth convex lozenge"
   ]
 }
