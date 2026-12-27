@@ -300,7 +300,9 @@
     "eurasian jay",
     "bengal tiger",
     "mountain gorilla",
-    "aardwolf"
+    "aardwolf",
+    "wolverine",
+    "greater kudu"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -496,7 +498,6 @@
     "flat oblong slab",
     "flattened ovoid disc",
     "hollow teardrop cylinder",
-    "smooth heavy walnut pod",
     "facetted biconical nugget",
     "smooth concave pod",
     "ribbed toroidal ring",
@@ -532,6 +533,8 @@
     "tapered ogival cone",
     "bent crescent block",
     "heavy ribbed walnut nodule",
-    "tapered rectangular block"
+    "tapered rectangular block",
+    "smooth heavy walnut pod",
+    "twisted conical horn"
   ]
 }
