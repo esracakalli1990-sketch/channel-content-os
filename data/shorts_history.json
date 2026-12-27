@@ -107,7 +107,6 @@
     "nautical sextant",
     "ocean sunfish",
     "sugar glider",
-    "axolotl",
     "basking shark",
     "atlantic puffin",
     "twin-propeller survey drone",
@@ -323,7 +322,8 @@
     "common raven",
     "wood duck",
     "greylag goose",
-    "common chaffinch"
+    "common chaffinch",
+    "axolotl"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -564,6 +564,7 @@
     "domed walnut wood pod",
     "creased hexagonal tile",
     "creased polygonal shield",
-    "slender winged pod"
+    "slender winged pod",
+    "canted triangular prism"
   ]
 }
