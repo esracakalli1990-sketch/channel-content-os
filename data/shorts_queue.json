@@ -130,5 +130,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-27T16:52:47+00:00",
+    "publish_at": "2026-12-30T17:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIKCWsxQgjrd7aojZ9-YtXLDlgsW9B2AALCJQACgOyIUcPdfespBUEnPQQ",
+    "file_unique_id": "AgADwiUAAoDsiFE",
+    "file_size": 2701533,
+    "caption": "aardwolf",
+    "concept": {
+      "shape": "tapered rectangular block",
+      "material": "antique copper and blackened steel",
+      "internal_detail": "fine copper gear teeth, tiny brass levers, and tension linkages",
+      "button": "a small square copper button flush with the top plate",
+      "button_short": "the small square copper button",
+      "creature": "aardwolf",
+      "shell_mechanic": "The tapered rectangular block slides apart into three telescoping metal sections that fan outward",
+      "emerging_parts": "Four slender jointed legs, a pointed head with large ear plates, and a striped dorsal ridge",
+      "signature_move": "its large metal ear plates swivel forward on their pivot pins and twitch once",
+      "turkish": "aardwolf: Kurt kurdu (Karınca yiyen, küçük sırtlan benzeri memeli) — konik dikdörtgen blok, antika bakır ve kararmış çelik"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
