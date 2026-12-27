@@ -1,31 +1,41 @@
-# Cowork görevi: 14 Unfoldables klibi üret ve Telegram'a gönder
+# Cowork görevi (v2): 14 Unfoldables klibini yeniden üret ve Telegram'a gönder
 
-## Amaç
-Aşağıdaki 14 fikrin her biri için Google Flow'da 9:16 dikey bir video klip üret ve klibi Telegram'daki **UnfoldablesLab** botuna gönder. Bot klipleri sıraya alıp YouTube ve Instagram'a kendisi yayınlıyor. 14 klip, 28 Aralık – 3 Ocak arasındaki bir haftalık yayını dolduruyor.
+## Önce bunu bil
+İlk denemede klipler **Veo** modeliyle üretildi ve sonuç kötüydü: dönüşüm yoktu, ekran kararıp bitmiş hale atlıyordu, yüzler gerçekçiydi. O klipler kuyruktan çıkarıldı. **Önceki klasördeki videoları (Belgeler\Unfoldables_Klipler) kullanma, hepsini yeniden üret.** Kullanıcı şu an bilgisayar başında değil; her şeyi onay beklemeden sen yapacaksın.
+
+## Başlamadan önce (bir kez)
+1. **İndirme ayarı:** Chrome'da `chrome://settings/downloads` adresini aç ve **"İndirmeden önce her dosyanın nereye kaydedileceğini sor"** seçeneğini **KAPAT**. Önceki denemede her indirmede kaydetme penceresi açıldı ve kullanıcı bunları tek tek elle kaydetmek zorunda kaldı. Bu ayar kapalıyken videolar otomatik olarak İndirilenler klasörüne iner.
+2. **Model:** Google Flow'da (labs.google/flow) video modeli olarak **Omni Flash 1.2**'yi seç. **Veo kullanma.** Model menüsünde Omni Flash 1.2 yoksa dur ve kullanıcıya bildir; başka bir model seçme.
+3. **Oran:** Görselde de videoda da **9:16 (dikey)**.
 
 ## Her fikir için adımlar (sırayla, birer birer)
-1. **Görsel:** Google Flow'u aç (labs.google/flow). En-boy oranını **9:16 (dikey)** seç. Fikrin **1) Görsel promptu** metnini aynen yapıştırıp görseli üret.
-2. **Video:** Üretilen görseli başlangıç karesi olarak kullan. Fikrin **2) Video promptu** metnini aynen yapıştırıp videoyu üret. Oran yine **9:16** olmalı.
-3. **Kontrol:** Videoyu izle. Kabul edilebilir olması için şunlar gerekli:
-   - Dikey olmalı.
-   - Avuçta duran kapalı nesne açılıp mekanik hayvana dönüşmeli.
-   - Bozuk el, kopuk geçiş veya yazı olmamalı.
-   Kötüyse aynı promptlarla bir kez daha dene.
-4. **İndir:** Videoyu MP4 olarak indir.
-5. **Gönder:** Telegram'da UnfoldablesLab bot sohbetini aç. Videoyu **video olarak** gönder (fotoğraf değil). Açıklama (caption) kısmına fikrin **İsim** satırındaki ismi **birebir aynı** yaz, örneğin `aardwolf`. Numara yazma, açıklamayı boş bırakma.
-6. **Onay:** Botun yanıtını bekle (1–3 dakika):
-   - `🗓 Sıraya alındı — <isim>` gelirse ve isim doğruysa sıradaki fikre geç.
-   - `⛔ Klip sıraya alınmadı … yatay` gelirse videoyu 9:16 olarak yeniden üret ve tekrar gönder.
+1. **Görsel:** Fikrin **1) Görsel promptu** metnini aynen yapıştır, 9:16 görsel üret.
+2. **Video:** Bu görseli başlangıç karesi yaparak (görselden video modu) fikrin **2) Video promptu** metnini aynen yapıştır. Model **Omni Flash 1.2**, oran 9:16.
+3. **Kalite kontrolü:** Videoyu baştan sona izle. Kabul için hepsi gerekli:
+   - Başta avuçta **kapalı nesne** var; başparmak düğmeye basıyor.
+   - Nesne **kesintisiz** açılıyor ve mekanik hayvana dönüşüyor. Kararma, kesme ya da bir anda bitmiş hale atlama yok.
+   - Hayvan baştan sona **metal ve dişli** görünüyor; gerçek deri, tüy veya canlı yüz yok.
+   - Dikey; bozuk el veya yazı yok.
+   Kurallara uymuyorsa aynı promptlarla **en fazla 2 kez** daha üret. Üçünde de olmazsa o fikri atla, gönderme ve raporda belirt.
+4. **İndir:** MP4 olarak indir; otomatik olarak İndirilenler'e iner.
+5. **Gönder:** Telegram'da **UnfoldablesLab** bot sohbetini aç. Videoyu **video olarak** gönder (fotoğraf değil). Açıklamaya fikrin **İsim** satırındaki ismi **birebir** yaz, örneğin `mute swan`. Numara yazma, açıklamayı boş bırakma.
+6. **Onay:** Botun yanıtını bekle (1–3 dk):
+   - `🗓 Sıraya alındı — <isim>` gelirse ve isim doğruysa sıradakine geç.
+   - `⛔ … yatay` gelirse 9:16 olarak yeniden üret, tekrar gönder.
    - `⛔ … daha önce yayınlanmış` gelirse o fikri atla.
-   - Yanıttaki isim yanlışsa dur, kullanıcıya bildir ve başka klip gönderme.
+   - Yanıttaki isim yanlışsa **dur**, başka klip gönderme, kullanıcıya bildir.
+
+## İlk klip testi
+İlk fikri (mute swan) üretip gönderdikten sonra kendi kendine şunu sor: *"Bu klip yukarıdaki kalite kurallarının hepsine uyuyor mu?"* Uymuyorsa ve 3 denemede düzelmediyse **görevi durdur** ve kullanıcıya bildir; kredi harcamaya devam etme.
 
 ## Kurallar
-- Klipleri bu listedeki sırayla, birer birer gönder; bir önceki onaylanmadan yenisini gönderme.
-- Promptları değiştirme, kısaltma ya da çevirme. Olduğu gibi kopyala.
-- Flow kotası biterse veya bir adım yapılamazsa dur, kaç klibin gönderildiğini kullanıcıya bildir.
-- İş bitince kullanıcıya şunları raporla: gönderilen klipler, botun verdiği yayın saatleri ve atlanan fikirler.
+- Sırayla, birer birer çalış; bir önceki onaylanmadan yenisini gönderme.
+- Promptları değiştirme, kısaltma ya da çevirme.
+- Flow kredisi biterse dur ve kaç klibin gittiğini bildir.
+- Bitince kullanıcıya raporla: gönderilen klipler ve yayın saatleri, atlananlar ve sebepleri, harcanan kredi.
 
 ---
+
 ## Fikir 1/14 — İsim: `mute swan`
 *mute swan: Kugu (Zarif, uzun boyunlu, iri su kusu) — ince kanatli hilal, parlak koyu bakir ve karartilmis celik*
 
