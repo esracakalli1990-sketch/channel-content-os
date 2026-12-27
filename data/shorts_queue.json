@@ -42,5 +42,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-27T16:38:31+00:00",
+    "publish_at": "2026-12-28T17:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIKAWsxPszQE2aPA-2C3C3Km8-_5FeSAAK8JQACgOyIUSr2aoEjNDcaPQQ",
+    "file_unique_id": "AgADvCUAAoDsiFE",
+    "file_size": 2848094,
+    "caption": "mute swan",
+    "concept": {
+      "shape": "slender winged crescent",
+      "material": "polished dark copper and blackened steel",
+      "internal_detail": "tightly wound bronze mainsprings and tiny brass escapement gears",
+      "button": "a small raised steel stud at the pointed tip",
+      "button_short": "the small raised steel stud",
+      "creature": "mute swan",
+      "shell_mechanic": "The crescent-shaped copper casing splits down its dorsal ridge and folds outward in two symmetrical halves",
+      "emerging_parts": "A long articulated neck with a ribbed beak and two folded wing assemblies",
+      "signature_move": "its hinged copper beak plates swing open and snap shut on their pivot with a crisp click, and its slender neck extends forward on its internal rail",
+      "turkish": "mute swan: Kugu (Zarif, uzun boyunlu, iri su kusu) — ince kanatli hilal, parlak koyu bakir ve karartilmis celik"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
