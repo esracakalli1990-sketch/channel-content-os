@@ -64,5 +64,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-27T16:46:37+00:00",
+    "publish_at": "2026-12-28T23:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIKA2sxQOoxAWmQwO7MSOLRwdihL-RZAAK_JQACgOyIUeJmhaQAAZkcYj0E",
+    "file_unique_id": "AgADvyUAAoDsiFE",
+    "file_size": 2750136,
+    "caption": "black-browed albatross",
+    "concept": {
+      "shape": "slender winged crescent",
+      "material": "dark blackened steel and polished copper wire",
+      "internal_detail": "microscopic brass gears and hairline copper tension springs",
+      "button": "a small protruding steel stud engraved with concentric ripples",
+      "button_short": "the protruding steel stud",
+      "creature": "black-browed albatross",
+      "shell_mechanic": "The crescent steel shell splits apart down its central spine and the two curved halves swing wide outward",
+      "emerging_parts": "Long articulated steel wing spans and a slim neck pivot",
+      "signature_move": "its polished copper beak plates pivot open and shut on their hinge with a crisp metallic click and its steel wings tilt once",
+      "turkish": "black-browed albatross: Karakasli albatros (Okyanus uzerinde su yuzune yakin suzulen buyuk deniz kusu) — ince kanatli hilal, koyu karartilmis celik ve cilali bakir tel"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
