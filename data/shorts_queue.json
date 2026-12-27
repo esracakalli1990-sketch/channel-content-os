@@ -86,5 +86,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-27T16:48:41+00:00",
+    "publish_at": "2026-12-29T17:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIKBWsxQT4k13z9cRiyihC6KPSkGp3QAALAJQACgOyIUc-lJ0oIsyp7PQQ",
+    "file_unique_id": "AgADwCUAAoDsiFE",
+    "file_size": 2551919,
+    "caption": "bengal tiger",
+    "concept": {
+      "shape": "bent crescent block",
+      "material": "dark oxidized copper with copper wire windings",
+      "internal_detail": "fine brass escapement wheels and interlocking miniature spring coils",
+      "button": "a small projecting copper pin on the underside",
+      "button_short": "the small projecting copper pin",
+      "creature": "bengal tiger",
+      "shell_mechanic": "The curved copper block unrolls in two sweeping sections along its internal hinges",
+      "emerging_parts": "Four jointed heavy metal legs and a low-slung striped head",
+      "signature_move": "its amber glass eyes light up yellow and its jointed jaw drops open on its hinge with a sharp snap",
+      "turkish": "bengal tiger: Bengal kaplani (Asya'da yasayan, buyuk, etobur cizgili memeli) — egik hilal blok, koyu oksitlenmis bakir ve bakir tel sarimlari"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
