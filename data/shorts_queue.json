@@ -1,27 +1,5 @@
 [
   {
-    "queued_at": "2026-12-28T07:08:33+00:00",
-    "publish_at": "2026-12-28T17:00:00+00:00",
-    "file_id": "BAACAgQAAxkBAAIKImsyCpzazC0vYGFC2DhbvI0dBd_iAAI1IgACgOyQUSRYQSv07hP2PQQ",
-    "file_unique_id": "AgADNSIAAoDskFE",
-    "file_size": 3633555,
-    "caption": "1",
-    "concept": {
-      "shape": "slender asymmetrical crescent",
-      "material": "patinated brass and oxidized silver with dark grain",
-      "internal_detail": "miniature escapement wheels and coiled hairsprings",
-      "button": "a small raised brass stud near the tip",
-      "button_short": "the small raised brass stud near the tip",
-      "creature": "smooth hammerhead shark",
-      "shell_mechanic": "The crescent brass casing splits apart along its central ridge and the two curved halves swing downward like gates",
-      "emerging_parts": "Two lateral pectoral fins and a broad flat cephalofoil head",
-      "signature_move": "its flat cephalofoil head pivots slowly from side to side on its neck pin with a small mechanical click",
-      "turkish": "smooth hammerhead shark: Çekiç basli köpekbaligi (Genis, çekiç biçiminde basli büyük deniz baligi) — ince asimetrik hilal, patine pirinç ve oksitlenmis gümüs"
-    },
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
-  },
-  {
     "queued_at": "2026-12-28T07:10:37+00:00",
     "publish_at": "2026-12-28T23:00:00+00:00",
     "file_id": "BAACAgQAAxkBAAIKJGsyCvogKANH6PJCeJ5DrVpbvjcFAAI3IgACgOyQUUJNKaQO_NrGPQQ",
