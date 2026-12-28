@@ -20,5 +20,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-28T07:10:37+00:00",
+    "publish_at": "2026-12-28T23:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIKJGsyCvogKANH6PJCeJ5DrVpbvjcFAAI3IgACgOyQUUJNKaQO_NrGPQQ",
+    "file_unique_id": "AgADNyIAAoDskFE",
+    "file_size": 3542671,
+    "caption": "2",
+    "concept": {
+      "shape": "heavy ribbed bronze cask",
+      "material": "dark cast bronze and blackened iron wire",
+      "internal_detail": "stacked cam cylinders and internal lever linkages",
+      "button": "a central fluted push-button on the flat base",
+      "button_short": "the central fluted push-button on the flat base",
+      "creature": "common wombat",
+      "shell_mechanic": "The heavy ribbed bronze cask divides cleanly down its dorsal seam and the outer plates slide outward to reveal the internal gearing",
+      "emerging_parts": "Four short stout limbs and a blunt square snout",
+      "signature_move": "its front metal paw lifts on its hinge and sets down again like a single clockwork step",
+      "turkish": "common wombat: Yaygin vombat (Kisa bacakli, güclü kazici memeli hayvan) — agir kaburgali bronz fiki, koyu döküm bronz ve kararmis demir tel"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
