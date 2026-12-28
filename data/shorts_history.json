@@ -325,7 +325,9 @@
     "axolotl",
     "alligator gar",
     "smooth hammerhead shark",
-    "common wombat"
+    "common wombat",
+    "common potoo",
+    "lumpfish"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -568,6 +570,8 @@
     "canted triangular prism",
     "smooth convex lozenge",
     "slender asymmetrical crescent",
-    "heavy ribbed bronze cask"
+    "heavy ribbed bronze cask",
+    "truncated conical billet",
+    "faceted hemispherical ingot"
   ]
 }
