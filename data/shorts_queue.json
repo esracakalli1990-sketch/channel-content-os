@@ -1,27 +1,5 @@
 [
   {
-    "queued_at": "2026-12-29T06:52:45+00:00",
-    "publish_at": "2026-12-29T23:00:00+00:00",
-    "file_id": "BAACAgQAAxkBAAIKO2szWLNWjB0jvEsMJegUyrTPCcpqAAKdJgAC9qSZUfg2OCml_6v0PQQ",
-    "file_unique_id": "AgADnSYAAvakmVE",
-    "file_size": 3515274,
-    "caption": "2",
-    "concept": {
-      "shape": "faceted hemispherical ingot",
-      "material": "cast bronze with greenish liver-of-sulfur patina",
-      "internal_detail": "miniature rack-and-pinion slides and coiled bronze springs",
-      "button": "a knurled copper plunger set into the dorsal ridge",
-      "button_short": "the knurled copper plunger on the dorsal ridge",
-      "creature": "lumpfish",
-      "shell_mechanic": "The faceted bronze hull segments slide outward on internal curved rails to expose the central mechanism",
-      "emerging_parts": "A rounded blunt-nosed head, a ribbed dorsal ridge, and two fan-shaped pectoral fins",
-      "signature_move": "its dark glass ocular lenses click outward slightly on threaded collars and its caudal fin pivots three times along a lateral swing arm",
-      "turkish": "lumpfish: Topak balığı (kuzey denizlerinde yaşayan, yuvarlak gövdeli ve vantuzlu dip balığı) — fasetli yarım küre külçe, kükürt karartmalı yeşilimsi döküm bronz"
-    },
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
-  },
-  {
     "queued_at": "2026-12-29T21:34:21+00:00",
     "publish_at": "2026-12-30T17:00:00+00:00",
     "file_id": "BAACAgQAAxkBAAIKRWs0J1O7VtojA6zonVhNUr6IkcbOAAL0IwAC9qShUeeWxf-Xtd8LPQQ",
