@@ -1,7 +1,7 @@
 [
   {
     "queued_at": "2026-12-29T06:50:43+00:00",
-    "publish_at": "2026-12-29T17:00:00+00:00",
+    "publish_at": "2026-12-29T17:21:29+00:00",
     "file_id": "BAACAgQAAxkBAAIKOWszV_zRKOdkdUfAJ01QukO3ObrgAAKcJgAC9qSZUaHXqkbGELIrPQQ",
     "file_unique_id": "AgADnCYAAvakmVE",
     "file_size": 3020712,
@@ -19,7 +19,9 @@
       "turkish": "common potoo: Yaygın potu (Güney Amerika'da yaşayan, ağaç dalı taklidi yapan gece kuşu) — kesik konik silindir takoz, eskitilmiş karartılmış demir ve yağlı ceviz ağacı"
     },
     "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
+    "idea_version": "8509dc8ab17e",
+    "attempts": 1,
+    "first_publish_at": "2026-12-29T17:00:00+00:00"
   },
   {
     "queued_at": "2026-12-29T06:52:45+00:00",
