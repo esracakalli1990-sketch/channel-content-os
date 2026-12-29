@@ -128,7 +128,6 @@
     "bighorn sheep",
     "jellyfish",
     "pocket watch",
-    "horned guan",
     "spectacled caiman",
     "yellow boxfish",
     "saltwater crustacean",
@@ -293,7 +292,6 @@
     "crested porcupine",
     "grey heron",
     "red-eared slider",
-    "marine iguana",
     "giant Pacific octopus",
     "great egret",
     "manta ray",
@@ -327,7 +325,9 @@
     "smooth hammerhead shark",
     "common wombat",
     "common potoo",
-    "lumpfish"
+    "lumpfish",
+    "marine iguana",
+    "horned guan"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -572,6 +572,8 @@
     "slender asymmetrical crescent",
     "heavy ribbed bronze cask",
     "truncated conical billet",
-    "faceted hemispherical ingot"
+    "faceted hemispherical ingot",
+    "canted triangular scroll",
+    "fluted pearlescent bronze bulb"
   ]
 }
