@@ -1,27 +1,5 @@
 [
   {
-    "queued_at": "2026-12-29T21:34:21+00:00",
-    "publish_at": "2026-12-30T17:00:00+00:00",
-    "file_id": "BAACAgQAAxkBAAIKRWs0J1O7VtojA6zonVhNUr6IkcbOAAL0IwAC9qShUeeWxf-Xtd8LPQQ",
-    "file_unique_id": "AgAD9CMAAvakoVE",
-    "file_size": 3246898,
-    "caption": "1",
-    "concept": {
-      "shape": "canted triangular scroll",
-      "material": "aged brass and dark walnut wood",
-      "internal_detail": "tiny interlocking steel gears and oscillating copper pendulums",
-      "button": "a small brass push-stud set flush into the wooden grain",
-      "button_short": "the brass push-stud set flush into the wooden grain",
-      "creature": "marine iguana",
-      "shell_mechanic": "The tiered wooden plates slide apart along their brass tracks and drop outward",
-      "emerging_parts": "Four jointed bronze limbs, a short crested head segment, and a segmented tail",
-      "signature_move": "its amber glass eyes light up with a faint amber glow and its hinged brass crest sways once from side to side on its neck pivot",
-      "turkish": "marine iguana: Deniz iguanasi (Galapagos adalarinda yasayan, otobur surungen) — egik ucgen kaydirilmis parca, eskitilmis pirinc ve koyu ceviz agaci"
-    },
-    "template_version": "22b0547924d3",
-    "idea_version": "8509dc8ab17e"
-  },
-  {
     "queued_at": "2026-12-29T21:36:24+00:00",
     "publish_at": "2026-12-30T23:00:00+00:00",
     "file_id": "BAACAgQAAxkBAAIKR2s0J3K9TvVk-EL-AXt9jLWcskYmAAL1IwAC9qShUb0gmhpP5BPkPQQ",
