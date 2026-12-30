@@ -340,6 +340,29 @@ def send_daily_prompts(
                                  # kept so a later top-up still counts it
                                  or (top_up_batch and entry.get("batch") == top_up_batch))
     ]
+    # Gemini came up short -- on 29 December its fallback model offered only
+    # creatures already on the channel, and the marine iguana went out for the
+    # fifth time. Rather than repeat, fill the gap from ideas that were sent
+    # earlier but never filmed (not last night's: the operator may still be
+    # making those). They go out like reopened ideas, with a note saying why.
+    missing = fresh_count - len(pairs)
+    if missing > 0 and not top_up_batch:
+        taken = {(e.get("batch"), e.get("index")) for e in reopened}
+        cutoff = datetime.now(UTC) - timedelta(hours=POOL_MIN_AGE_HOURS)
+        pool = [
+            e for e in pending
+            if not e.get("used_at") and (e.get("batch"), e.get("index")) not in taken
+            and not (e.get("reopened") and not e.get("reopened_sent"))
+            and _created_before(e, cutoff)
+        ]
+        for entry in pool[:missing]:
+            entry["reopened"] = True
+            entry["reopen_note"] = POOL_NOTE
+            entry.pop("reopened_sent", None)
+            reopened.append(entry)
+        if pool[:missing]:
+            logger.info("Filled %d idea(s) from the unfilmed pool", len(pool[:missing]))
+
     # Each batch is numbered from one, because that is what the operator writes
     # on the clips. A running counter would have made tonight's first idea
     # "#11" while the caption still said "1".
@@ -543,6 +566,17 @@ def ideas_paused(root: Path | None = None, now: datetime | None = None) -> str:
     if queued <= IDEAS_PAUSE_MIN_QUEUE:
         return ""
     return f"haftalık mod: {until} tarihine kadar, kuyrukta {queued} klip var"
+
+
+POOL_MIN_AGE_HOURS = 36
+POOL_NOTE = "Gemini yeni fikir üretemedi; daha önce gelip çekilmemiş bir fikir yeniden gönderiliyor."
+
+
+def _created_before(entry: dict, cutoff: datetime) -> bool:
+    try:
+        return datetime.fromisoformat(entry.get("created_at", "")) < cutoff
+    except ValueError:
+        return False
 
 
 def _is_fresh(entry: dict) -> bool:

@@ -737,9 +737,11 @@ def generate_concepts(
             banned_families.update(significant_words(concept.creature))
 
     if not kept:
-        # Better a repeat than a silent day with no ideas at all.
-        logger.warning("Every suggestion repeated something; using them anyway")
-        kept = ask(count, rejected)
+        # Repeats used to be accepted here ("better a repeat than a silent
+        # day"), which is how the marine iguana reached the channel a fifth
+        # time on 29 December. The caller now fills a shortfall from ideas
+        # sent earlier but never filmed, so nothing is let through.
+        logger.warning("Every suggestion repeated something; none kept")
 
     logger.info("Generated %d concept(s): %s", len(kept), ", ".join(c.creature for c in kept))
     return kept[:count]

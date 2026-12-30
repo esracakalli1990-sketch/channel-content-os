@@ -1236,12 +1236,12 @@ class CreatureVarietyTests(unittest.TestCase):
         self.assertEqual([c.creature for c in concepts], ["barn owl"])
         self.assertEqual(provider.calls, 1)
 
-    def test_a_day_is_never_left_without_ideas(self):
-        """If everything the model offers repeats, shipping a repeat still
-        beats sending nothing."""
+    def test_repeats_are_never_let_through(self):
+        """29 December: the old last resort shipped a fifth marine iguana. A
+        shortfall is now filled from unfilmed ideas by the caller instead."""
         provider = self._provider([["stag beetle"]])
         concepts = self.sp.generate_concepts(provider, count=1, avoid=["stag beetle"])
-        self.assertEqual(len(concepts), 1)
+        self.assertEqual(concepts, [])
 
 
 class SubjectChoiceTests(unittest.TestCase):
@@ -1986,6 +1986,42 @@ class PromptDeliveryTests(unittest.TestCase):
             asked.clear()
             shorts_pipeline.send_daily_prompts(None, count=2, root=root)
             self.assertEqual(asked, [2])
+
+    def test_a_shortfall_is_filled_from_unfilmed_ideas(self):
+        from dataclasses import asdict
+        from datetime import UTC, datetime, timedelta
+        from channel_ops import notifications, shorts_pipeline, shorts_prompts
+        from channel_ops.shorts_prompts import PromptPair
+
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "data").mkdir()
+            old_day = (datetime.now(UTC) - timedelta(days=3)).isoformat()
+            last_night = (datetime.now(UTC) - timedelta(hours=12)).isoformat()
+            pool = [
+                {"index": 1, "batch": old_day, "created_at": old_day,
+                 "concept": asdict(_concept("wood duck"))},
+                {"index": 1, "batch": last_night, "created_at": last_night,
+                 "concept": asdict(_concept("pine marten"))},
+            ]
+            (root / "data" / "shorts_pending.json").write_text(json.dumps(pool), "utf-8")
+            sent = []
+            for target, name, value in (
+                (notifications, "send_message", lambda text, **kw: sent.append(text) or {}),
+                (shorts_pipeline, "generate_prompt_pairs",
+                 lambda *a, count, **k: [PromptPair(_concept("new 0"), "t2i", "i2v")]),
+                (shorts_prompts, "render", lambda c: PromptPair(c, "t2i", "i2v")),
+            ):
+                original = getattr(target, name)
+                setattr(target, name, value)
+                self.addCleanup(setattr, target, name, original)
+
+            shorts_pipeline.send_daily_prompts(None, count=2, root=root)
+            pending = json.loads((root / "data" / "shorts_pending.json").read_text("utf-8"))
+            tonight = [e for e in pending if e["batch"] == pending[-1]["batch"]]
+            self.assertEqual(sorted(e["concept"]["creature"] for e in tonight),
+                             ["new 0", "wood duck"], "last night's idea is left alone")
+            self.assertTrue(any("Gemini yeni fikir" in t for t in sent))
 
     def test_ideas_are_recorded_even_when_telegram_refuses(self):
         with TemporaryDirectory() as tmp:
