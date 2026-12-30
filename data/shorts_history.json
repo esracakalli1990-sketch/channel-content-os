@@ -327,7 +327,8 @@
     "common potoo",
     "lumpfish",
     "marine iguana",
-    "horned guan"
+    "horned guan",
+    "laughing kookaburra"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -457,7 +458,6 @@
     "flattened oval block",
     "spherical pod",
     "grooved cylindrical bolt",
-    "curved triangular prism",
     "tapered cylindrical drum",
     "smooth convex obelisk",
     "ribbed tubular housing",
@@ -574,6 +574,7 @@
     "truncated conical billet",
     "faceted hemispherical ingot",
     "canted triangular scroll",
-    "fluted pearlescent bronze bulb"
+    "fluted pearlescent bronze bulb",
+    "curved triangular prism"
   ]
 }
