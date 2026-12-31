@@ -328,7 +328,9 @@
     "lumpfish",
     "marine iguana",
     "horned guan",
-    "laughing kookaburra"
+    "laughing kookaburra",
+    "common blackbird",
+    "shortfin mako"
   ],
   "shapes": [
     "smooth almond wedge",
@@ -542,7 +544,6 @@
     "arched ovate carapace",
     "crested rhomboid nodule",
     "slender crescent wedge",
-    "canted quadrilateral slab",
     "curved asymmetrical crescent",
     "heavy cast iron bivalve husk",
     "creased folding scroll",
@@ -575,6 +576,8 @@
     "faceted hemispherical ingot",
     "canted triangular scroll",
     "fluted pearlescent bronze bulb",
-    "curved triangular prism"
+    "curved triangular prism",
+    "canted quadrilateral slab",
+    "slender elliptical pod"
   ]
 }
