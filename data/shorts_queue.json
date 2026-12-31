@@ -20,5 +20,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2026-12-31T06:55:36+00:00",
+    "publish_at": "2026-12-31T23:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIKX2s1-_tUNrTMK0_kWMr6mLyacXaVAAK9JQACIgOxUdsuU2MgoW1UPQQ",
+    "file_unique_id": "AgADvSUAAiIDsVE",
+    "file_size": 3479904,
+    "caption": "2",
+    "concept": {
+      "shape": "curved triangular prism",
+      "material": "antique pewter with aged brass joints",
+      "internal_detail": "miniature leaf springs and weighted pendulums",
+      "button": "a round pewter toggle at the tapered tip",
+      "button_short": "the round pewter toggle",
+      "creature": "laughing kookaburra",
+      "shell_mechanic": "The triangular prism separates along its pewter seams and the side panels slide outward to expose the interior frame",
+      "emerging_parts": "A stout hinged beak plate and two small folded tail vanes",
+      "signature_move": "its hinged beak plate swings open wide on its pivot and snaps shut again with a crisp click",
+      "turkish": "laughing kookaburra: Gulen kukaburra (Avustralya'da yasayan, sesli otusleriyle bilinen kus) — egik ucgen prizma, antika kalay ve eskitilmis pirinc"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
