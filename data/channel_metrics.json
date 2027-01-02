@@ -488,5 +488,19 @@
     "dead_count": 7,
     "hit_count": 123,
     "shorts_measure": "engaged"
+  },
+  {
+    "at": "2027-01-02T02:25:52+00:00",
+    "subscribers": 13900,
+    "views": 23988769,
+    "videos": 335,
+    "watch_hours": 0.0,
+    "shorts_views_90d": 7879063,
+    "mature_count": 332,
+    "median_views": 4608.0,
+    "median_retention": 128.9,
+    "dead_count": 7,
+    "hit_count": 123,
+    "shorts_measure": "engaged"
   }
 ]
