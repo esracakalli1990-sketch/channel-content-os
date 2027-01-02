@@ -20,5 +20,27 @@
     },
     "template_version": "22b0547924d3",
     "idea_version": "8509dc8ab17e"
+  },
+  {
+    "queued_at": "2027-01-02T07:38:39+00:00",
+    "publish_at": "2027-01-02T23:00:00+00:00",
+    "file_id": "BAACAgQAAxkBAAIKj2s4qQ-2uzyafFktOopayeZUyqfzAAKRJAACLw7AUcKnxOTL5w-GPQQ",
+    "file_unique_id": "AgADkSQAAi8OwFE",
+    "file_size": 3878493,
+    "caption": "2",
+    "concept": {
+      "shape": "heavy ribbed walnut nodule",
+      "material": "dark oiled walnut wood and brushed pewter",
+      "internal_detail": "tiny steel rack-and-pinion gears and miniature pivoting linkages",
+      "button": "a flush pewter disk set into the rounded side",
+      "button_short": "the flush pewter disk",
+      "creature": "mountain gorilla",
+      "shell_mechanic": "The ribbed wooden casing splits down the midline and swings outward on hidden brass pivots",
+      "emerging_parts": "Two heavy articulated arms and a low crested skull block",
+      "signature_move": "its steel knuckles tap once against the palm surface with a crisp metallic thud",
+      "turkish": "mountain gorilla: Dag gorili (Afrika daglarinda yasayan, iri, otobur primat) — agir kaburgali ceviz agaci yumru, koyu yaglanmis ceviz agaci ve fircalanmis kalay"
+    },
+    "template_version": "22b0547924d3",
+    "idea_version": "8509dc8ab17e"
   }
 ]
